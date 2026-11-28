@@ -1948,7 +1948,7 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
     <div class="controls">
       <div class="choice" role="group" aria-label="Receiver test"><span>Receiver test</span><button type="button" class="pick" data-ctl="caseStudy" data-set="0" aria-pressed="true">Window line</button><button type="button" class="pick" data-ctl="caseStudy" data-set="1" aria-pressed="false">Radio turn</button></div>
       <div class="choice" role="group" aria-label="Reflector"><span>Reflector</span><button type="button" class="pick" data-ctl="reflector" data-set="0" aria-pressed="true">MilliMirror</button><button type="button" class="pick" data-ctl="reflector" data-set="1" aria-pressed="false">Copper plane</button><button type="button" class="pick" data-ctl="reflector" data-set="2" aria-pressed="false">Panel removed</button></div>
-      <label class="slider"><span>Receiver heading</span><input type="range" data-ctl="heading" min="-180" max="180" step="1" value="0"><output data-val="heading" data-fmt="{±v}°">undefined</output></label>
+      <label class="slider"><span>Receiver heading</span><input type="range" data-ctl="heading" min="-180" max="180" step="1" value="0"><output data-val="heading" data-fmt="{±v}°">0°</output></label>
     </div>
     <div class="ros">
       <div class="ro est"><span>Reflected power <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mmLinkPower">–</b></div>
@@ -1978,7 +1978,7 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
     <div class="tocs">More Views</div>
     <div class="tocg"><a class="tocrow lit" href="#exp-kg2" data-name="Sensing Universe: More Views"><span class="tn">&#9678;</span><span class="tt"><b>Sensing Universe</b><small>Citations, similar technique, and gaps.</small></span></a></div>
     <div class="tocl">Explore Simulator</div>
-    <div class="tocsets" style="--n:2"><div class="tocset check"><div class="tocs">Check the Paper</div><div class="tocg one"><a class="tocrow q" href="#sim-real"><span class="tn">1</span><span class="tt"><b>Real-to-Simulation Gap</b><small>Measured beam shapes and coverage in 60 GHz tests.</small></span></a><a class="tocrow q" href="#exp-ablation"><span class="tn">2</span><span class="tt"><b>Ablation study</b><small>How much does each design step help at 57 GHz?</small></span></a><a class="tocrow q" href="#exp-related"><span class="tn">3</span><span class="tt"><b>Comparison with related work</b><small>Which reflector sends more power away from the center?</small></span></a></div></div><div class="tocset beyond"><div class="tocs">Go Beyond the Paper</div><div class="tocg one"><a class="tocrow q" href="#exp-general"><span class="tn">4</span><span class="tt"><b>Generalization study</b><small>Where does the beam peak as fan aim and frequency change?</small></span></a><a class="tocrow q" href="#exp-physics"><span class="tn">5</span><span class="tt"><b>Physical conditions</b><small>Which build changes scatter power away from the aim?</small></span></a><a class="tocrow q" href="#exp-array"><span class="tn">6</span><span class="tt"><b>Optimal array setup design</b><small>Can fewer tiles keep power high at 45°?</small></span></a></div></div></div>
+    <div class="tocsets" style="--n:2"><div class="tocset check"><div class="tocs">Check the Paper</div><div class="tocg one"><a class="tocrow q" href="#sim-real"><span class="tn">1</span><span class="tt"><b>Real-to-Simulation Gap</b><small>How close is our simulated beam to the measured one?</small></span></a><a class="tocrow q" href="#exp-ablation"><span class="tn">2</span><span class="tt"><b>Ablation study</b><small>How much does each design step help at 57 GHz?</small></span></a><a class="tocrow q" href="#exp-related"><span class="tn">3</span><span class="tt"><b>Comparison with related work</b><small>Which reflector reaches farther along the receiver line?</small></span></a></div></div><div class="tocset beyond"><div class="tocs">Go Beyond the Paper</div><div class="tocg one"><a class="tocrow q" href="#exp-general"><span class="tn">4</span><span class="tt"><b>Generalization study</b><small>Does the fan keep its aim when read outside its band?</small></span></a><a class="tocrow q" href="#exp-physics"><span class="tn">5</span><span class="tt"><b>Physical conditions</b><small>How much does a wrong material value scatter power away from the aim?</small></span></a><a class="tocrow q" href="#exp-array"><span class="tn">6</span><span class="tt"><b>Optimal array setup design</b><small>Can fewer tiles keep power high at 45°?</small></span></a></div></div></div>
     <div class="tocl">Done?</div>
     <button type="button" class="tocrow end" data-end="ask"><span class="tn">&#10003;</span><span class="tt"><b>End exploration</b><small>Finish here; you can still come back.</small></span></button>
   </div>
@@ -2068,51 +2068,26 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
 </section>
 
 <!-- 28 · Exploration 1 · Real-to-Simulation Gap -->
-<section class="slide dense" id="sim-real" data-name="Exploration 1 · Real-to-Simulation Gap" data-level="3" data-part="3 · Explore" data-home="explore" data-marks="authors:close researchers:close downstream:close" data-steps="8" data-camera="none">
+<section class="slide dense" id="sim-real" data-name="Exploration 1 · Real-to-Simulation Gap" data-level="3" data-part="3 · Explore" data-home="explore" data-marks="authors:close researchers:close downstream:close" data-camera="none">
   <div class="text">
     <div class="eyebrow set check">Check the Paper &middot; 1 of 3</div>
     <h2>Real-to-Simulation Gap</h2>
-    <p class="why"><span class="more">Field traces include the effects of the radios and the site.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The field points come from the paper’s plots. Tilts and warping are possible causes of the power changes in the size test. The ideal model predicts the bounce from the panel.</span></span></p>
-    <div class="tabs"><span data-tab="0">Beams</span><span data-tab="1">Size</span><span data-tab="2">Channels</span><span data-tab="3">Window</span><span data-tab="4">Corner</span><span data-tab="5">Scans</span><span data-tab="6">Bench</span><span data-tab="7">Synthesis</span><span data-tab="8">Printing</span></div>
-    <div class="only" data-only="0">
-      <p class="why"><span class="more">The dashed model trace shows the shape of the 20° fan.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The shape view scales the model and the measured 20° fan to their own peaks. The field view keeps the same power scale for all three widths.</span></span></p>
+    <p class="ask"><b>Question</b> <span class="more">How close is our simulated beam to the measured one?<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The authors measured printed panels at 60 GHz, the receiver on a 10 m arc (Fig. 14). Our simulation uses ideal cells and no room or radio effects. Both curves are scaled to their own peaks.</span></span></p>
+    <dl class="fcw"><div class="ch"><dt>You change</dt><dd>the beam width the panel is designed for</dd></div></dl>
+    <ol class="turns">
+      <li class="turn has" data-n="1" data-at="pre:fan10"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="fan10" data-to='{"realBeam":1}' aria-pressed="false">10° fan</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The page starts on the 20° fan. A 10° design narrows the fan.</span></span></li>
+      <li class="turn has" data-n="2" data-at="pre:pencil"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="pencil" data-to='{"realBeam":0}' aria-pressed="false">1° pencil beam</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">A 1° design sends one narrow beam toward 45°.</span></span></li>
+      <li class="turn has" data-n="3" data-at="pre:fan20"><span class="n">3</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="fan20" data-to='{"realBeam":2}' aria-pressed="false">Back to 20° fan</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Back to the 20° fan the page starts on.</span></span></li>
+    </ol>
+    <button type="button" class="allctl">Show all controls</button>
+    <div class="ros">
+      <div class="ro"><span>Half-power width · paper (measured) <i class="pdot paper" role="img" title="measured by the authors" aria-label="paper"></i></span><b data-ro="mmRealPaper">—</b></div>
+      <div class="ro"><span>Half-power width · our simulation <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mmRealOurs">—</b></div>
     </div>
-    <div class="only" data-only="1">
-      <p class="why">Received power near the main beam rose about 3 dB and then 4 dB as the panel area doubled.</p>
-    </div>
-    <div class="only" data-only="2">
-      <p class="why"><span class="more">The tests compare two panels aimed at 45° on three channels of one 60 GHz radio.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The narrowband design fits 60.48 GHz; the wideband fit covers all three centers. The ideal 16 cm reference uses the aperture from the size test. The modeled wideband design keeps more power at 45° on the outer channels, with a lower peak at the center channel.</span></span></p>
-    </div>
-    <div class="only" data-only="3">
-      <p class="why">The panel helped at the window and when the receiver faced away from the sender.</p>
-    </div>
-    <div class="only" data-only="4">
-      <p class="why"><span class="more">Flat copper gave its strongest return near the center of the receiver line.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">At +1.6 m, MilliMirror gave −58 dBm and flat copper gave −62 dBm. The tripod trace is the radio link with the reflector removed.</span></span></p>
-      <a class="btn link" href="#exp-related">Open the corner model</a>
-    </div>
-    <div class="only" data-only="5">
-      <p class="why"><span class="more">The radios found the panel’s direction with their usual beam scans.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The first scan steers the sender. The second steers the receiver while the original sender records power. Colors show the strength reported at each scan and receiver location.</span></span></p>
-    </div>
-    <div class="only" data-only="6">
-      <p class="why"><span class="more">The authors tested how size, beam width and aim change reflected strength.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The paper’s model and full-wave sweeps show size, width and aim. In (d), the design points back toward the sender, away from the ordinary mirror direction.</span></span></p>
-    </div>
-    <div class="only" data-only="7">
-      <p class="why"><span class="more">The synthesis methods distribute power differently across the fan.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Fig. 5 shows weak spots within the target beam for Fourier and joint fits. The distributions summarize the sample directions inside and outside the main beam.</span></span></p>
-    </div>
-    <div class="only" data-only="8">
-      <p class="why"><span class="more">The paper tested how printing choices affect reflection.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">In one full-wave test the panel was designed for permittivity 2.5. The other tests varied cell width or compared dielectric cells with air grooves. Material mismatch and cell width had small effects.</span></span></p>
-    </div>
-    <a class="btn link" href="https://xyzhang.ucsd.edu/papers/Kun.Qian_MobiCom22_MilliMirror.pdf#page=11" target="_blank" rel="noopener">Open field-test figures ↗</a>
+    <p class="result ours" title="Our simulation’s number, not the paper’s"><b>What you saw</b> <span class="more"><span data-ro="mmRealResult"></span><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Half-power width: the span between the outermost receiver angles within 3 dB of the peak. The field curve also holds the radios, tilts and the site, which the model leaves out.</span></span></p>
+    <a class="btn link" href="https://xyzhang.ucsd.edu/papers/Kun.Qian_MobiCom22_MilliMirror.pdf#page=11" target="_blank" rel="noopener">Open Fig. 14 in the paper ↗</a>
   </div>
-  <div class="panel shown helped" data-panel="mmMeasuredBeams" data-only="0" style="left:780px;top:206px;width:1020px;height:692px"><div class="pt">Measured beam shapes<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> Measured beam cuts and an ideal fan shape.</p><p><b>How to read it</b> Read the wider fan by the span of its strong central peak.</p></div></div>
-  <div class="panel shown helped" data-panel="mmMeasuredSize" data-only="1" style="left:780px;top:206px;width:1020px;height:692px"><div class="pt">Aperture size and received power<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> Redrawn angular cuts and radio rate thresholds.</p><p><b>How to read it</b> Compare the three panel sizes at 45 degrees.</p></div></div>
-  <div class="panel shown helped" data-panel="mmMeasuredBand" data-only="2" style="left:780px;top:206px;width:1020px;height:692px"><div class="pt">Frequency and beam direction<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> Measurements across three channels above an ideal model.</p><p><b>How to read it</b> Compare peak directions, then read which design keeps more power at 45° on both outer channels.</p></div></div>
-  <div class="panel shown helped" data-panel="mmMeasuredRoom" data-only="3" style="left:780px;top:206px;width:1020px;height:692px"><div class="pt">Window coverage and radio orientation<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> Power along the window line and power as the radio turns in place.</p><p><b>How to read it</b> Compare the traces with the panel and with no panel.</p></div></div>
-  <div class="panel shown helped" data-panel="mmMeasuredCorner" data-only="4" style="left:780px;top:206px;width:1020px;height:692px"><div class="pt">Corner coverage and field sites<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> Field traces and a scaled ideal shape for two reflectors, beside the field boxes.</p><p><b>How to read it</b> Compare the stepped-panel return in the field and ideal plots, and use the boxes to see the spread at each site.</p></div></div>
-  <div class="panel shown helped" data-panel="mmMeasuredScans" data-only="5" style="left:780px;top:206px;width:1020px;height:692px"><div class="pt"><span class="lc">Beam</span> scans toward the panel<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> The sender and receiver scan tests from the paper.</p><p><b>How to read it</b> Near 0°, the warmer colors show the strongest links in the fan.</p></div></div>
-  <div class="panel shown helped" data-panel="mmBench" data-only="6" style="left:780px;top:206px;width:1020px;height:692px"><div class="pt">Reflection model and full-wave checks<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> Four simulated parameter sweeps from the paper.</p><p><b>How to read it</b> Read how strength changes with area, width and direction.</p></div></div>
-  <div class="panel shown helped" data-panel="mmSynthesisEvidence" data-only="7" style="left:780px;top:206px;width:1020px;height:692px"><div class="pt">Comparing synthesis methods<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> Four synthesized fan beams and distributions of their reflection levels.</p><p><b>How to read it</b> Read weak spots as dark patches inside the fan and use the lower plots to count the fraction of directions below a level.</p></div></div>
-  <div class="panel shown helped" data-panel="mmBuildEvidence" data-only="8" style="left:780px;top:206px;width:1020px;height:692px"><div class="pt">Printing and material checks<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> Full-wave comparisons of material, width and air grooves.</p><p><b>How to read it</b> The air grooves send a stronger peak back at 0°, while the dielectric cells concentrate more in the steered beam.</p></div></div>
+  <div class="panel shown helped" data-panel="mmRealWidth" style="left:780px;top:300px;width:1020px;height:600px"><div class="pt"><span class="lc">Fan</span> width: paper and our simulation<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> The measured cut and our simulated cut for the same designed width.</p><p><b>How to read it</b> The solid line is the paper (measured), the dashed line our simulation, each from its own peak.</p></div></div>
 </section>
 
 <!-- 29 · Exploration 2 · Ablation study -->
@@ -2123,22 +2098,22 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
     <p class="ask"><b>Question</b> How much does each design step help at 57 GHz?</p>
     <dl class="fcw"><div class="ch"><dt>You change</dt><dd>Which steps build the beam</dd></div></dl>
     <ol class="turns">
-      <li class="turn has" data-n="1" data-at="pre:phase-off"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> Skip phase from depth.</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="phase-off" data-to='{"phaseCells":false,"fanShape":false,"bandUnion":false}' aria-pressed="false">Flat mirror</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The wave strikes the panel head-on. With equal cell phases, the beam returns at 0°. Fan shaping needs different phases across the cells.</span></span></li>
-      <li class="turn has" data-n="2" data-at="pre:fan-off"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="fan-off" data-to='{"phaseCells":true,"fanShape":false,"bandUnion":false}' aria-pressed="false">Fan shape off</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Shift the phase by the same amount from cell to cell. This aims one thin beam and skips the fit across the band.</span></span></li>
-      <li class="turn has" data-n="3" data-at="pre:union-off"><span class="n">3</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="union-off" data-to='{"phaseCells":true,"fanShape":true,"bandUnion":false}' aria-pressed="false">Band union off</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Fit the fan at 64 GHz alone. The fan shifts when read at 57 GHz.</span></span></li>
-      <li class="turn has" data-n="4" data-at="pre:all-on"><span class="n">4</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="all-on" data-to='{"phaseCells":true,"fanShape":true,"bandUnion":true}' aria-pressed="false">All parts on</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Fit the fan from 57 to 71 GHz. The dashed line shows this fit in each test.</span></span></li>
+      <li class="turn has" data-n="1" data-at="pre:phase-off"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> Skip phase from depth.</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="phase-off" data-to='{"phaseCells":false,"fanShape":false,"bandUnion":false}' aria-pressed="false">Equal cell phases (flat mirror)</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The wave strikes the panel head-on. With equal cell phases, the beam returns at 0°. Fan shaping needs different phases across the cells.</span></span></li>
+      <li class="turn has" data-n="2" data-at="pre:fan-off"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="fan-off" data-to='{"phaseCells":true,"fanShape":false,"bandUnion":false}' aria-pressed="false">One thin beam, no fan fit</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Shift the phase by the same amount from cell to cell. This aims one thin beam and skips the fit across the band.</span></span></li>
+      <li class="turn has" data-n="3" data-at="pre:union-off"><span class="n">3</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="union-off" data-to='{"phaseCells":true,"fanShape":true,"bandUnion":false}' aria-pressed="false">Fan fit at 64 GHz only</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Fit the fan at 64 GHz alone. The fan shifts when read at 57 GHz.</span></span></li>
+      <li class="turn has" data-n="4" data-at="pre:all-on"><span class="n">4</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="all-on" data-to='{"phaseCells":true,"fanShape":true,"bandUnion":true}' aria-pressed="false">Back to all steps on</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Back to the start: the fan fit from 57 to 71 GHz. The dashed line shows this fit in each test.</span></span></li>
     </ol>
     <button type="button" class="allctl">Show all controls</button>
     <details class="morectl"><summary>More controls</summary>
     <div class="controls">
-      <button type="button" class="switch" data-ctl="phaseCells" aria-pressed="true"><i></i>Cell phase</button>
-      <button type="button" class="switch" data-ctl="fanShape" aria-pressed="true"><i></i>Fan shape</button>
-      <button type="button" class="switch" data-ctl="bandUnion" aria-pressed="true"><i></i>Band union</button>
+      <button type="button" class="switch" data-ctl="phaseCells" aria-pressed="true"><i></i>Phase from cell depth</button>
+      <button type="button" class="switch" data-ctl="fanShape" aria-pressed="true"><i></i>Fan-shaped target</button>
+      <button type="button" class="switch" data-ctl="bandUnion" aria-pressed="true"><i></i>Fit across 57–71 GHz</button>
     </div>
     </details>
     <div class="ros">
-      <div class="ro"><span>Fan low · this try <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="tryFloor">–</b></div>
-      <div class="ro"><span>Fan low · all on <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="fullFloor">–</b></div>
+      <div class="ro"><span>Weakest point in the fan · this try <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="tryFloor">–</b></div>
+      <div class="ro"><span>Weakest point · all steps on <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="fullFloor">–</b></div>
     </div>
     <p class="result ours" title="Our simulation’s number, not the paper’s"><b>What you saw</b> <span class="more"><span data-ro="ablResult"></span><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Each value is the low point from 35° to 55°. This bench tests the Fig. 5 fan at 57 GHz. Fig. 9 tests a pencil beam.</span></span><span class="rq" data-k="all-on"><span class="rqt"><span class="pq" data-src="§4.2">the power of the main beam is distributed over a wide region</span></span> <span class="pq pcite" data-src="§4.2" data-pq="the power of the main beam is distributed over a wide region"></span></span></p>
   </div>
@@ -2150,21 +2125,20 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
   <div class="text">
     <div class="eyebrow set check">Check the Paper &middot; 3 of 3</div>
     <h2>Comparison with related work</h2>
-    <p class="ask"><b>Question</b> Which reflector sends more power away from the center?</p>
-    <p class="why box"><span class="more">A passive flat reflector concentrates power near the center of the receiver line.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The panels have the same area. Khawaja et al. and Peng et al. studied passive metal reflectors (§2). This comparison uses the same-size copper plate in MilliMirror’s lobby test (Fig. 21).</span></span></p>
-    <dl class="fcw"><div class="fx"><dt>Fixed</dt><dd>Same aperture</dd></div><div class="ch"><dt>You change</dt><dd>Receiver offset</dd></div><div class="wa"><dt>You watch</dt><dd>Modeled reflection strength</dd></div></dl>
+    <p class="ask"><b>Question</b> <span class="more">Which reflector reaches farther along the receiver line?<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Flat copper is the passive metal reflector of earlier work: Khawaja et al. and Peng et al. (§2). The paper set a copper plate of the same area in its lobby test (Fig. 21).</span></span></p>
+    <dl class="fcw"><div class="fx"><dt>Fixed</dt><dd>Same panel area</dd></div><div class="ch"><dt>You change</dt><dd>Receiver offset</dd></div><div class="wa"><dt>You watch</dt><dd>Reflected strength</dd></div></dl>
     <ol class="turns">
-      <li class="turn has wide" data-n="1" data-at="cue" data-by="cue ctl:cornerOffset"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Drag the receiver along the line or use the slider.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Zero is where the flat plate sends its strongest reflection.</span></span></span><span class="tctl controls"><label class="slider"><span>Receiver offset</span><input type="range" data-ctl="cornerOffset" min="-3.2" max="3.2" step="0.1" value="1.2"><output data-val="cornerOffset" data-fmt="{±v.1} m">1.2 m</output></label></span></li>
+      <li class="turn has wide" data-n="1" data-at="cue" data-by="cue ctl:cornerOffset"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Drag the receiver along the line.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Zero is where the flat plate sends its strongest reflection. The slider also moves the receiver.</span></span></span><span class="tctl controls"><label class="slider"><span>Receiver offset</span><input type="range" data-ctl="cornerOffset" min="-3.2" max="3.2" step="0.1" value="1.2"><output data-val="cornerOffset" data-fmt="{±v.1} m">1.2 m</output></label></span></li>
+      <li class="turn has" data-n="2" data-at="pre:start"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="start" data-to='{"cornerOffset":1.2}' aria-pressed="false">Back to start</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The receiver goes back to +1.2 m, where the page starts.</span></span></li>
     </ol>
     <button type="button" class="allctl">Show all controls</button>
     <div class="ros">
-      <div class="ro"><span>Stepped return <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mmFan">—</b></div>
-      <div class="ro"><span>Flat return <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mmFlat">—</b></div>
+      <div class="ro"><span>Stepped panel · our simulation <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mmFan">—</b></div>
+      <div class="ro"><span>Flat copper · our simulation <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mmFlat">—</b></div>
     </div>
-    <p class="result ours" title="Our simulation’s number, not the paper’s"><b>What you saw</b> <span data-ro="mmRelatedResult"></span></p>
-    <a class="btn link" href="#sim-real">Open field evidence</a>
+    <p class="result ours" title="Our simulation’s number, not the paper’s"><b>What you saw</b> <span class="more"><span data-ro="mmRelatedResult"></span><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">At +1.6 m the paper measured −58 dBm with MilliMirror and −62 dBm with flat copper (§7.3).</span></span></p>
   </div>
-  <div class="panel shown helped" data-panel="mmCompare" style="left:780px;top:502px;width:1020px;height:381px"><div class="pt">Ideal reflection around a corner<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> A flat copper baseline and a fan design at the same scale.</p><p><b>How to read it</b> Higher radar cross section (RCS), in dBsm, means a stronger reflection toward the receiver.</p></div></div>
+  <div class="panel shown helped" data-panel="mmCompare" style="left:780px;top:502px;width:1020px;height:381px"><div class="pt">Lobby corner: paper and our simulation<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The paper’s measured lobby curves and our simulated returns for both reflectors.</p><p><b>How to read it</b> Solid lines are the paper (measured), dashed lines our simulation; each source is drawn from its stronger reflector.</p></div></div>
 </section>
 
 <!-- 31 · Exploration 4 · Generalization study -->
@@ -2172,18 +2146,20 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
   <div class="text">
     <div class="eyebrow set beyond">Go Beyond the Paper &middot; 1 of 3</div>
     <h2>Generalization study</h2>
-    <p class="ask"><b>Question</b> Where does the beam peak as fan aim and frequency change?</p>
-    <dl class="fcw"><div class="ch"><dt>You change</dt><dd>Fan aim, widths, design band and read frequency</dd></div></dl>
+    <p class="ask"><b>Question</b> Does the fan keep its aim when read outside its band?</p>
+    <dl class="fcw"><div class="ch"><dt>You change</dt><dd>The frequency the panel is read at</dd></div></dl>
     <ol class="turns">
-      <li class="turn has wide" data-n="1" data-at="ctl:genTarget"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Aim near 75°.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The paper’s pencil beam lost about 4 dB at 70° from the panel normal. That gives a span of about ±70° at that loss. This bench keeps cell gain fixed.</span></span></span><span class="tctl controls"><label class="slider"><span>Fan aim</span><input type="range" data-ctl="genTarget" min="5" max="80" step="1" value="45"><output data-val="genTarget" data-fmt="{v}°">45°</output></label></span></li>
-      <li class="turn has wide" data-n="2" data-at="ctl:genWidth"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Widen the fan to 30°.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">A broad fan uses the same set of cells. The shade shows the part of the target that fits in the view.</span></span></span><span class="tctl controls"><label class="slider"><span>Horizontal width</span><input type="range" data-ctl="genWidth" min="1" max="36" step="1" value="10"><output data-val="genWidth" data-fmt="{v}°">10°</output></label></span></li>
-      <li class="turn has wide" data-n="3" data-at="ctl:genFreq"><span class="n">3</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Read past 71 GHz.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The cell depths stay fixed as the read frequency changes. The paper chose 57 to 71 GHz for its WiGig example.</span></span></span><span class="tctl controls"><label class="slider"><span>Read frequency (GHz)</span><input type="range" data-ctl="genFreq" min="50" max="78" step="0.02" value="60.48"><output data-val="genFreq" data-fmt="{v.2}">60.48</output></label></span></li>
+      <li class="turn has wide" data-n="1" data-at="ctl:genFreq"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Read past 71 GHz.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The cell depths stay fixed as the read frequency changes. The paper chose 57 to 71 GHz for its WiGig example.</span></span></span><span class="tctl controls"><label class="slider"><span>Read frequency (GHz)</span><input type="range" data-ctl="genFreq" min="50" max="78" step="0.02" value="60.48"><output data-val="genFreq" data-fmt="{v.2}">60.48</output></label></span></li>
+      <li class="turn has" data-n="2" data-at="pre:f50"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="f50" data-to='{"genFreq":50}' aria-pressed="false">Read at 50 GHz</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Far below the band: the same cells now give each wave a different phase step.</span></span></li>
+      <li class="turn has" data-n="3" data-at="pre:f60"><span class="n">3</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="f60" data-to='{"genFreq":60.48}' aria-pressed="false">Back to 60.48 GHz</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Back to the start: the center of the WiGig channel the fan is fitted at.</span></span></li>
     </ol>
     <button type="button" class="allctl">Show all controls</button>
     <details class="morectl"><summary>More controls</summary>
     <div class="controls">
+      <label class="slider"><span>Fan aim</span><input type="range" data-ctl="genTarget" min="5" max="80" step="1" value="45"><output data-val="genTarget" data-fmt="{v}°">45°</output></label>
+      <label class="slider"><span>Horizontal fan width</span><input type="range" data-ctl="genWidth" min="1" max="36" step="1" value="10"><output data-val="genWidth" data-fmt="{v}°">10°</output></label>
       <label class="slider"><span>Design bandwidth (GHz)</span><input type="range" data-ctl="genBand" min="2.16" max="14" step="0.04" value="2.16"><output data-val="genBand" data-fmt="{v.2}">2.16</output></label>
-      <label class="slider"><span>Vertical width</span><input type="range" data-ctl="genVertical" min="1" max="18" step="1" value="5"><output data-val="genVertical" data-fmt="{v}°">5°</output></label>
+      <label class="slider"><span>Vertical fan width</span><input type="range" data-ctl="genVertical" min="1" max="18" step="1" value="5"><output data-val="genVertical" data-fmt="{v}°">5°</output></label>
     </div>
     </details>
     <div class="ros">
@@ -2200,18 +2176,23 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
   <div class="text">
     <div class="eyebrow set beyond">Go Beyond the Paper &middot; 2 of 3</div>
     <h2>Physical conditions</h2>
-    <p class="ask"><b>Question</b> Which build changes scatter power away from the aim?</p>
-    <dl class="fcw"><div class="ch"><dt>You change</dt><dd>Material, pitch, thinnest layer and space between print heights</dd></div></dl>
+    <p class="ask"><b>Question</b> How much does a wrong material value scatter power away from the aim?</p>
+    <dl class="fcw"><div class="ch"><dt>You change</dt><dd>The material’s actual permittivity</dd></div></dl>
     <ol class="turns">
-      <li class="turn has wide" data-n="1" data-at="ctl:condEps"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Set permittivity to 3.5 to change wavelength and phase delay in the cell.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The paper designed for 2.5 and changed the simulated value to test mismatch. Here the design uses the measured PA 12 value of 2.55. The slider changes the value that sets each cell’s phase delay.</span></span></span><span class="tctl controls"><label class="slider"><span>Permittivity</span><input type="range" data-ctl="condEps" min="2.5" max="3.5" step="0.05" value="2.55"><output data-val="condEps" data-fmt="{v.2}">2.55</output></label></span></li>
-      <li class="turn has wide" data-n="2" data-at="ctl:condPitch"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Increase the pitch to 2.5 mm.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Pitch is the gap between cell centers. Past a quarter wavelength, some angles can share a phase step. The paper kept the panel at 4 × 4 cm. Here the cell count stays fixed, so the panel grows with pitch.</span></span></span><span class="tctl controls"><label class="slider"><span>Cell pitch</span><input type="range" data-ctl="condPitch" min="0.8" max="2.5" step="0.05" value="1.25"><output data-val="condPitch" data-fmt="{v.2} mm">1.25 mm</output></label></span></li>
-      <li class="turn has wide" data-n="3" data-at="ctl:condFloor"><span class="n">3</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Set the thinnest layer to 1.4 mm.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The floor is the least depth needed for strength when printed. A higher floor shifts the whole depth range. The paper’s full-wave test saw a stronger mirror return as its cell model grew less exact. Here phase errors at the band edge can raise that return.</span></span></span><span class="tctl controls"><label class="slider"><span>Thickness floor</span><input type="range" data-ctl="condFloor" min="0.4" max="1.4" step="0.1" value="0.4"><output data-val="condFloor" data-fmt="{v.1} mm">0.4 mm</output></label></span></li>
-      <li class="turn has wide" data-n="4" data-at="ctl:condStep"><span class="n">4</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Set print heights 0.4 mm apart.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The paper uses 0.1 mm steps. A larger step rounds the cell depths more. Zero keeps them exact.</span></span></span><span class="tctl controls"><label class="slider"><span>Print step</span><input type="range" data-ctl="condStep" min="0" max="0.4" step="0.05" value="0.1"><output data-val="condStep" data-fmt="{v.2} mm">0.10 mm</output></label></span></li>
+      <li class="turn has wide" data-n="1" data-at="ctl:condEps"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Set permittivity to 3.5.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The paper designed for 2.5 and changed the simulated value to test mismatch. Here the design uses the measured PA 12 value of 2.55. The slider changes the value that sets each cell’s phase delay.</span></span></span><span class="tctl controls"><label class="slider"><span>Actual permittivity</span><input type="range" data-ctl="condEps" min="2.5" max="3.5" step="0.05" value="2.55"><output data-val="condEps" data-fmt="{v.2}">2.55</output></label></span></li>
+      <li class="turn has" data-n="2" data-at="pre:eps-design"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn preset" data-preset="eps-design" data-to='{"condEps":2.55}' aria-pressed="false">Back to the design value 2.55</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Back to the start: the material matches the value the cells were designed for.</span></span></li>
     </ol>
     <button type="button" class="allctl">Show all controls</button>
+    <details class="morectl"><summary>More controls</summary>
+    <div class="controls">
+      <label class="slider"><span>Cell pitch</span><input type="range" data-ctl="condPitch" min="0.8" max="2.5" step="0.05" value="1.25"><output data-val="condPitch" data-fmt="{v.2} mm">1.25 mm</output></label>
+      <label class="slider"><span>Thinnest layer</span><input type="range" data-ctl="condFloor" min="0.4" max="1.4" step="0.1" value="0.4"><output data-val="condFloor" data-fmt="{v.1} mm">0.4 mm</output></label>
+      <label class="slider"><span>Print height step</span><input type="range" data-ctl="condStep" min="0" max="0.4" step="0.05" value="0.1"><output data-val="condStep" data-fmt="{v.2} mm">0.10 mm</output></label>
+    </div>
+    </details>
     <div class="ros">
-      <div class="ro"><span>Return at 45° <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="buildAim">–</b></div>
-      <div class="ro"><span>Mirror return · 0° <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="buildZero">–</b></div>
+      <div class="ro"><span>Return at the 45° aim <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="buildAim">–</b></div>
+      <div class="ro"><span>Flat-mirror return at 0° <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="buildZero">–</b></div>
     </div>
     <p class="result ours" title="Our simulation’s number, not the paper’s"><b>What you saw</b> <span class="more"><span data-ro="buildResult"></span><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The curves keep 64 × 64 cells and one gain per cell. They show the ideal field at the 71 GHz band edge.</span></span></p>
   </div>
@@ -2223,26 +2204,23 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
   <div class="text">
     <div class="eyebrow set beyond">Go Beyond the Paper &middot; 3 of 3</div>
     <h2>Optimal array setup design</h2>
-    <p class="ask"><b>Question</b> <span class="more">Can fewer tiles keep power high at 45°?<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Try to keep the dot high at 45° as you remove or move tiles.</span></span></p>
+    <p class="ask"><b>Question</b> <span class="more">Can fewer tiles keep power high at 45°?<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Try to keep the dot high at 45° as you remove or move tiles. Each simulator tile holds 16 × 16 cells.</span></span></p>
     <ol class="turns">
-      <li class="turn" data-n="1" data-at="panel:mmPlan"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> Move a tile or drag it past the frame.</span></li>
-      <li class="turn" data-n="2" data-at="ctl:mmTile"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> Change the number of tiles.</span></li>
+      <li class="turn" data-n="1" data-at="panel:mmPlan"><span class="n">1</span><span class="tsay"><b class="yt">Your turn</b> <span class="more">Move a tile or drag it past the frame.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">A moved tile gets each cell’s reflection delay from the nearest full-grid spot. A real tile keeps its printed depths when moved. Orange overlaps are left out.</span></span></span></li>
+      <li class="turn has wide" data-n="2" data-at="ctl:mmTile"><span class="n">2</span><span class="tsay"><b class="yt">Your turn</b> Change the number of tiles.</span><span class="tctl controls"><label class="slider"><span>Tiles</span><input type="range" data-ctl="mmTile" min="1" max="72" step="1" value="16"><output data-val="mmTile" data-fmt="{v}">16</output></label></span></li>
+      <li class="turn has" data-n="3" data-at="act:layout:square"><span class="n">3</span><span class="tsay"><b class="yt">Your turn</b> Press</span><span class="tctl controls"><button type="button" class="btn" data-act="layout:square">Back to the 8 × 8 cm start</button></span><span class="more tmore"><button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The full 8 × 8 cm grid of 16 tiles the page starts on.</span></span></li>
     </ol>
     <button type="button" class="allctl">Show all controls</button>
     <div class="controls">
-      <label class="slider"><span>Tiles</span><input type="range" data-ctl="mmTile" min="1" max="72" step="1" value="16"><output data-val="mmTile" data-fmt="{v}">undefined</output></label>
-      <button type="button" class="btn" data-act="layout:square">8 × 8 cm</button>
       <button type="button" class="btn" data-act="layout:rectangular">16 × 8 cm</button>
       <button type="button" class="btn" data-act="layout:indoor">10 × 10 cm</button>
       <button type="button" class="btn" data-act="layout:large">16 × 16 cm</button>
     </div>
     <div class="ros">
       <div class="ro"><span>Active cells <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mmCells">–</b></div>
-      <div class="ro"><span>Active width × height <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mmExtent">–</b></div>
       <div class="ro est"><span>Power at 45° <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mmArrayPower">–</b></div>
     </div>
-    <p class="why"><span class="more">Each simulator tile holds 16 × 16 cells.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">A moved tile gets each cell’s reflection delay from the nearest full-grid spot. A real tile keeps its printed depths when moved. Orange overlaps are left out.</span></span></p>
-    <p class="why"><span class="more">Power is relative to the full 8 × 8 cm grid at 45°.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The angle is measured from straight out from the panel. The dashed line shows the chosen full grid. Both curves use 60.48 GHz.</span></span></p>
+    <p class="why"><span class="more">Power is relative to the full 8 × 8 cm grid.<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The angle is measured from straight out from the panel. The dashed line shows the chosen full grid. Both curves use 60.48 GHz. The panel sizes are those of Fig. 15 and §7.3.</span></span></p>
   </div>
   <div class="capsule"></div>
   <div class="panel shown helped" data-panel="mmPlan" style="left:780px;top:202px;width:530px;height:677px"><div class="pt"><span class="lc">Tile</span> positions (<span class="lc">mm</span>)<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-over" role="tooltip"><p><b>It shows</b> Each square is a tile, so a gap leaves fewer cells to form the beam.</p><p><b>How to read it</b> Drag a tile by its center and let go past the outer frame to remove it.</p></div></div>
@@ -2304,21 +2282,33 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
   <div class="parts open">
     <div class="part"><div class="pn">Not modelled</div><p>Shown by the paper, not simulated here.</p>
     <ol>
+      <li><span class="more">Four synthesis methods and distributions of main- and side-beam levels<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">It compares four synthesis methods, not the model with a measurement. The page for the separate axis fits compares two fits live.</span></span> <span class="src">Fig. 5</span></li>
+      <li><span class="more">Size, width, aim and source versus mirror return at 10°–80° incidence<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">It checks the paper’s own model against full-wave simulation. It has no measurement to set beside our simulation.</span></span> <span class="src">Fig. 6</span></li>
+      <li><span class="more">Full-wave material, width and air-groove tests in panels (a), (b) and (d)<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">These are full-wave tests, not measurements. The Physical conditions page changes the same build choices in our model.</span></span> <span class="src">Fig. 10</span></li>
+      <li><span class="more">Single and paired pencil-beam cuts<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The gap page sets one measured quantity beside the model: the fan widths of Fig. 14.</span></span> <span class="src">Fig. 13</span></li>
+      <li><span class="more">Measured received power for three aperture sizes<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The array page simulates the same three panel sizes. The measured curves are not drawn there.</span></span> <span class="src">Fig. 15</span></li>
+      <li><span class="more">Measured narrowband and wideband channel cuts<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The band-union page simulates the wideband design. The measured channel cuts are not drawn there.</span></span> <span class="src">Fig. 16</span></li>
+      <li><span class="more">RSS (dBm) across sender scan angles and receiver locations<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The radio’s antenna weights are needed to model its beam scan.</span></span> <span class="src">Fig. 17</span></li>
+      <li><span class="more">RSS (dBm) across receiver scan angles and positions in the reverse test<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The radio’s antenna weights are needed to model its beam scan.</span></span> <span class="src">Fig. 18</span></li>
+      <li><span class="more">Window link strength by receiver location<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The end-to-end simulator models the window line. The measured curve is not drawn there.</span></span> <span class="src">Fig. 19</span></li>
+      <li><span class="more">Link strength by receiver orientation<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The end-to-end simulator models the radio turn. The measured curve is not drawn there.</span></span> <span class="src">Fig. 20</span></li>
+      <li><span class="more">Approximate received-power boxes for four field sites<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The model leaves out the extra signal paths at each site.</span></span> <span class="src">Fig. 22</span></li>
       <li><span class="more">Curved metal reflector simulations<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Curved metal currents need a different electromagnetic model.</span></span> <span class="src">Fig. 23</span></li>
+      <li><span class="more">Airfide 802.11ad received-power to data-rate map<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The model gives reflected strength, not the radio’s data rate.</span></span> <span class="src">Table 2</span></li>
       <li><span class="more">Open-field receiver arc<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Field cuts show the receiver angle on the reflector’s 10 m semicircle.</span></span> <span class="src">Fig. 12(a); §7.2</span></li>
       <li><span class="more">Airfide antenna selection<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Tests used all eight 6 × 6 sender arrays and one receiver element.</span></span> <span class="src">§7.1; Fig. 12(a)</span></li>
-      <li><span class="more">Sender scan angle<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The scan is shown from the paper. The radio's antenna weights are needed to model it live.</span></span> <span class="src">Fig. 17; §7.2</span></li>
-      <li><span class="more">Receiver scan angle<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The reverse scan is shown from the paper. The radio's antenna weights are needed to model it live.</span></span> <span class="src">Fig. 18; §7.2</span></li>
+      <li><span class="more">Sender scan angle<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The radio's antenna weights are needed to model the scan.</span></span> <span class="src">Fig. 17; §7.2</span></li>
+      <li><span class="more">Receiver scan angle<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The radio's antenna weights are needed to model the reverse scan.</span></span> <span class="src">Fig. 18; §7.2</span></li>
       <li><span class="more">Cylindrical reflector curvature<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The scale ranges from a flat plate at 0 to a half cylinder at 1. The model uses flat arrays.</span></span> <span class="src">Fig. 23(a); §8</span></li>
       <li><span class="more">Cylindrical reflector size<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The paper varied curved surfaces from 1 to 4 cm. The model solves only flat sheets.</span></span> <span class="src">Fig. 23(b); §8</span></li>
-      <li><span class="more">Field site<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">Power at four sites is shown in the evidence. The model leaves out extra signal paths in each room or outdoor site.</span></span> <span class="src">Fig. 22; §8</span></li>
-      <li><span class="more">Return-to-source incidence<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The evidence shows the paper's incidence sweep. The live slice uses a set incidence for its reflector.</span></span> <span class="src">Fig. 6(d); §3.3</span></li>
-      <li><span class="more">Small test panel side length<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The evidence shows the paper's smaller 2–8 cm panels. The layout starts with its larger field samples.</span></span> <span class="src">Fig. 6(a); §3.3</span></li>
+      <li><span class="more">Field site<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The model leaves out extra signal paths in each room or outdoor site (Fig. 22).</span></span> <span class="src">Fig. 22; §8</span></li>
+      <li><span class="more">Return-to-source incidence<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The paper sweeps the incidence in its own model (Fig. 6(d)). The live slice uses a set incidence for its reflector.</span></span> <span class="src">Fig. 6(d); §3.3</span></li>
+      <li><span class="more">Small test panel side length<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The paper models smaller 2–8 cm panels (Fig. 6(a)). The layout starts with its larger field samples.</span></span> <span class="src">Fig. 6(a); §3.3</span></li>
       <li><span class="more">Manual one-cell depth<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The demo automatically sweeps a full phase cycle; the solver sets array depths.</span></span> <span class="src">Fig. 2(b); §3.1</span></li>
       <li><span class="more">Printer material<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The model uses the measured PA 12 value. VisiJet M3 and VeroClear were compared for print quality.</span></span> <span class="src">§5.1</span></li>
       <li><span class="more">Backing metal thickness<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The build uses the paper's 15 µm copper film. The phase model treats the film as an ideal conductor.</span></span> <span class="src">§5.2; Fig. 11</span></li>
       <li><span class="more">Vertical aim of the fan<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The main live plot is the horizontal slice of the reflector. The example fan is centered at 0° vertically.</span></span> <span class="src">§3.2; Fig. 5</span></li>
-      <li><span class="more">Pencil, paired or fan beams<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The evidence shows each field pattern. The adjustable solver starts from a single fan or pencil beam.</span></span> <span class="src">Figs. 13–14; §7.2</span></li>
+      <li><span class="more">Pencil, paired or fan beams<button type="button" class="tip" aria-label="More">i</button><span class="tipbox" role="tooltip">The adjustable solver starts from a single fan or pencil beam. The gap page compares the 1°, 10° and 20° designs.</span></span> <span class="src">Figs. 13–14; §7.2</span></li>
     </ol>
     </div>
     <div class="part"><div class="pn">Known gaps</div><p>Found by the checks and left as it is.</p>
@@ -8979,27 +8969,61 @@ function mmBench(g, ctx, w, h) {
   });
   mmCanvasCaption(g, w, h, "Fig. 6 · Approximate points from the paper");
 }
-const mmEvidenceSources = [
-  [11, "Open measured beam figures"], [11, "Open the aperture-size figure"],
-  [11, "Open the channel comparison"], [12, "Open the building tests"],
-  [12, "Open the lobby and field-site figures"], [11, "Open the field scan figures"],
-  [6, "Open the simulation benchmarks"], [5, "Open the synthesis results"],
-  [8, "Open the printing simulations"],
+// The Real-to-Simulation Gap: Fig. 14's measured cuts beside our ideal model, one designed width at a time.
+const mmRealBeams = [
+  { width: 1, key: "pencil", name: "1° pencil beam" },
+  { width: 10, key: "fan10", name: "10° fan" },
+  { width: 20, key: "fan20", name: "20° fan" },
 ];
-
+const mmRealState = defineSim("sim-real", {
+  rest: [0, 0, 0], auto: () => [0, 0, 0], ctl: { auto: false, realBeam: 2 }, make: () => ({}),
+});
+mmRealState.own = (name) => { mmRealState.mmTry = name; };
+function mmRealCurves() {
+  const beam = mmRealBeams[clamp(Math.round(mmRealState.ctl.realBeam), 0, 2)];
+  const paper = mmPeakNorm(MM_FIELD[14][beam.key]);
+  const ours = mmPeakNorm(CHAIN.pattern({ nx: 80, ny: 80, widthDeg: beam.width, angles: mmSmoothAngle }));
+  return { beam, paper, ours };
+}
+// The span between the outermost receiver angles within 3 dB of the peak (half power), in degrees.
+// The field curve is noisy: a dip inside the beam must not cut the span short.
+function mmHalfPowerWidth(pts) {
+  const near = pts.filter(p => p && p[1] >= -3).map(p => p[0]);
+  return Math.max(...near) - Math.min(...near);
+}
+function mmRealWidth(g, ctx, w, h) {
+  const { beam, paper, ours } = mmRealCurves();
+  text(g, "Designed for a " + beam.name, w - 30, 40, { size: 24, font: FONT, weight: 630, align: "right" });
+  mmEvidenceChart(g, [20, 40, w - 40, h - 100], {
+    sx: [20,30,40,50,60], sy: [-30,-24,-18,-12,-6,0],
+    xlabel: "Receiver azimuth (°)", ylabel: "Power from its own peak (dB)", at: 45, atLabel: "45° aim",
+    series: [
+      { pts: paper, label: "paper (measured)", token: "measured" },
+      { pts: ours, label: "our simulation", token: "second", dash: [10, 6] },
+    ],
+  });
+  mmCanvasCaption(g, w, h, "Fig. 14 · Field curve");
+}
 PAGES["sim-real"] = {
-  update(S, { step }) {
-    S.show3d = 0;
-    const [paperPage, label] = mmEvidenceSources[step];
-    const link = document.querySelector('#sim-real a[href^="' + mmOpenPaper + '"]');
-    if (link && link.textContent !== label + " ↗") {
-      link.textContent = label + " ↗";
-      link.href = mmOpenPaper + "#page=" + paperPage;
-    }
+  fresh() { delete mmRealState.mmTry; },
+  update(S) { S.show3d = 0; },
+  ro() {
+    const { beam, paper, ours } = mmRealCurves();
+    const a = mmHalfPowerWidth(paper), b = mmHalfPowerWidth(ours);
+    return {
+      mmRealPaper: a.toFixed(1) + "°",
+      mmRealOurs: b.toFixed(1) + "°",
+      mmRealResult: !mmRealState.mmTry ? "" : "For the " + beam.name + ", our half-power width is "
+        + Math.abs(b - a).toFixed(1) + "° " + (b >= a ? "wider" : "narrower") + " than the measured one.",
+    };
   },
-  panel: Object.fromEntries(Object.entries({ mmMeasuredBeams, mmMeasuredSize, mmMeasuredBand, mmMeasuredRoom, mmMeasuredCorner, mmMeasuredScans, mmBench })
-    .map(([name, draw]) => [name, mmFitCanvas(draw, 1150, 692)])),
+  panel: { mmRealWidth: mmFitCanvas(mmRealWidth, 1150, 692) },
+  lights: { main: "mmRealWidth", by: { preset: ["mmRealWidth", "mmRealPaper", "mmRealOurs"] } },
 };
+// The template wires presets on its simulator pages only; the gap page is not one, so its presets are wired here.
+for (const el of document.querySelectorAll('#sim-real [data-preset]')) {
+  el.addEventListener("click", (e) => { e.stopPropagation(); applyPreset("sim-real", el); });
+}
 
 const mmMethods = [
   { label: "Iterative Fourier", short: "Fourier", token: "interf" },
@@ -9110,8 +9134,8 @@ function mmBuildEvidence(g, ctx, w, h) {
   mmCanvasCaption(g, w, h, "Fig. 10(a,b,d) · Approximate full-wave results");
 }
 
-PAGES["sim-real"].panel.mmSynthesisEvidence = mmFitCanvas(mmSynthesisEvidence, 1150, 692);
-PAGES["sim-real"].panel.mmBuildEvidence = mmFitCanvas(mmBuildEvidence, 1150, 692);
+// Figs. 5, 6, 10, 13 and 15–22 are drawn by the functions above but are no longer windows of the gap page:
+// each answers another question than the gap (references/content.md, "Lessons from the owner's walk-throughs").
 const mmRelatedOptions = {
   nx: 80, ny: 80, incidentDeg: -45, targetDeg: 45, widthDeg: 20, elevationWidthDeg: 2,
 };
@@ -9164,8 +9188,8 @@ PAGES["exp-related"] = {
     S.paths.mmIncident = { pts: [tx, panel], a: 0.75 };
     S.paths.mmReflected = { pts: [panel, rx], a: 0.85 };
     S.paths.mmSpecular = { pts: [panel, mmCornerPosition(0)], a: 0.48 };
-    S.labels.push({ p: tx, text: "Sender", dy: -34 }, { p: panel, text: "Reflector", dy: -44 });
-    S.labels.push({ p: rx, text: "Receiver", dx: -8, dy: -37 });
+    S.labels.push({ p: tx, text: "Sender radio", dy: -34 }, { p: panel, text: "Reflector", dy: -44 });
+    S.labels.push({ p: rx, text: "Receiver radio", dx: -8, dy: -37 });
     const cue = cueOf(mmRelatedState, "Drag along receiver line");
     if (cue) S.labels.push({ p: rx, text: cue[0], cls: cue[1].replace(" drag", ""), dy: 36 });
   },
@@ -9180,22 +9204,28 @@ PAGES["exp-related"] = {
   },
   panel: {
     mmCompare: mmFitCanvas((g, ctx, w, h) => {
+      // Each source is drawn from the stronger of its two reflectors: the paper's field curves (dBm, Fig. 21)
+      // and our simulated returns (dBsm) have different units, so each is set to its own common peak.
+      const fromPeak = (rows) => {
+        const peak = Math.max(...rows.flatMap(r => r.filter(Boolean).map(p => p[1])));
+        return rows.map(r => r.map(p => p && [p[0], p[1] - peak]));
+      };
+      const ours = fromPeak([false, true].map(mirror =>
+        CHAIN.pattern({ ...mmRelatedOptions, mirror, angles: mmRelatedAngles }).map((p, i) => [mmRelatedOffsets[i], p[1]])));
+      const paper = fromPeak([MM_FIELD[21].panel, MM_FIELD[21].flat]);
       const series = [
-        [false, "Stepped panel", "second", null],
-        [true, "Flat copper", "accent", [9,6]],
-      ].map(([mirror, label, token, dash]) => ({
-        label, token, dash,
-        pts: CHAIN.pattern({ ...mmRelatedOptions, mirror, angles: mmRelatedAngles }).map((p, i) => [mmRelatedOffsets[i], p[1]]),
-      }));
-      mmEvidenceChart(g, [65, 24, w - 130, 410], {
+        { label: "Stepped panel · paper (measured)", token: "second", pts: paper[0] },
+        { label: "Flat copper · paper (measured)", token: "accent", pts: paper[1] },
+        { label: "Stepped panel · our simulation", token: "second", dash: [9, 6], pts: ours[0] },
+        { label: "Flat copper · our simulation", token: "accent", dash: [9, 6], pts: ours[1] },
+      ];
+      mmEvidenceChart(g, [65, 10, w - 130, 420], {
         sx: [-3.2,-2.4,-1.6,-0.8,0,0.8,1.6,2.4,3.2],
-        sy: [-45,-35,-25,-15,-5,5,15,25], xlabel: "Receiver offset (m)", ylabel: "Modeled RCS (dBsm) · 5 m to center of receiver line",
+        sy: [-40,-30,-20,-10,0], xlabel: "Receiver offset (m)", ylabel: "dB from the stronger reflector, for each source",
         at: mmRelatedState.ctl.cornerOffset, series,
       });
-      text(g, "Khawaja et al. and Peng et al. use passive reflectors whose pose sets the return angle (§2).",
-        w / 2, h - 44, { size: 17, col: C["ink-2"], align: "center" });
-      text(g, "The plotted comparison is ideal, using the lobby setup from Qian et al., MobiCom 2022 · Fig. 21.",
-        w / 2, h - 19, { size: 17, col: C["ink-2"], align: "center" });
+      text(g, "Flat copper: the passive metal reflector of Khawaja et al. and Peng et al. (§2) · lobby test, Fig. 21.",
+        w / 2, h - 16, { size: 17, col: C["ink-2"], align: "center" });
     }, 1150, 495),
   },
   lights: { main: "mmCompare", by: { drag: ["mmCompare", "mmFan", "mmFlat"], cornerOffset: ["mmCompare", "mmFan", "mmFlat"] } },
@@ -12639,7 +12669,7 @@ const FB_H2C = "https://cdn.jsdelivr.net/npm/html2canvas-pro@1.5.8/dist/html2can
 const PAGE_THUMBS = {"about":"thumbs/about.jpg","all":"thumbs/all.jpg","c1":"thumbs/c1.jpg","c2":"thumbs/c2.jpg","c3":"thumbs/c3.jpg","c4":"thumbs/c4.jpg","demo":"thumbs/demo.jpg","exp-ablation":"thumbs/exp-ablation.jpg","exp-array":"thumbs/exp-array.jpg","exp-general":"thumbs/exp-general.jpg","exp-kg":"thumbs/exp-kg.jpg","exp-kg2":"thumbs/exp-kg2.jpg","exp-physics":"thumbs/exp-physics.jpg","exp-related":"thumbs/exp-related.jpg","exp-world":"thumbs/exp-world.jpg","explore":"thumbs/explore.jpg","gap":"thumbs/gap.jpg","how":"thumbs/how.jpg","idea":"thumbs/idea.jpg","inuse":"thumbs/inuse.jpg","level-1":"thumbs/level-1.jpg","motivation":"thumbs/motivation.jpg","open":"thumbs/open.jpg","s1":"thumbs/s1.jpg","s2":"thumbs/s2.jpg","s3":"thumbs/s3.jpg","s4":"thumbs/s4.jpg","see":"thumbs/see.jpg","sense2sim":"thumbs/sense2sim.jpg","sim-real":"thumbs/sim-real.jpg","start-2":"thumbs/start-2.jpg","start":"thumbs/start.jpg","terms":"thumbs/terms.jpg","title":"thumbs/title.jpg","use":"thumbs/use.jpg","who":"thumbs/who.jpg"};
 // what each answer says it came from: the simulation (its repository's name, Sense2Sim-<paper>), the kit's version and
 // the kind of reader (as picked on the first page, or the default kind marked "not picked"); tools/site.mjs fills S2S_SITE
-const S2S_SITE = {"name":"Sense2Sim-MilliMirror","kit":"6.0.0-alpha.85","title":"MilliMirror: 3D Printed Reflecting Surface for Millimeter-Wave Coverage Expansion","url":"https://ambient-intelligence-lab-umich-eecs.github.io/Sense2Sim-MilliMirror/","build":"20261128T180116","opening":true};
+const S2S_SITE = {"name":"Sense2Sim-MilliMirror","kit":"6.0.0-alpha.85","title":"MilliMirror: 3D Printed Reflecting Surface for Millimeter-Wave Coverage Expansion","url":"https://ambient-intelligence-lab-umich-eecs.github.io/Sense2Sim-MilliMirror/","build":"20261128T193243","opening":true};
 const s2sSite = () => S2S_SITE.name || (location.pathname.match(/\/(Sense2Sim-[^/]+)\//) || [])[1] || document.title;
 const s2sKit = () => S2S_SITE.kit || "";
 // A reader never works on an older page than the site's (the owner, 2026-11-22: “每次进入强制刷新浏览器缓存”): as the page
