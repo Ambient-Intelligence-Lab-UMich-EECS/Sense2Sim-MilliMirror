@@ -1664,7 +1664,7 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
     <p class="why reveal" data-step="6"><span class="ours" title="Our words, not the paper’s">Imagine a meeting room served by a 60 GHz access point, whose beam a body can block: such rooms are where a printed surface could help.</span></p>
   </div>
   <div class="panel shown helped rowp" data-panel="inuseZoom" data-only="3" style="left:780px;width:500px"><div class="pt">the surface, seen close<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> A corner of the surface, seen close: thousands of tiny plastic blocks, each with metal under it.</p><p><b>How to read it</b> Each block's height is set when it is printed; together they aim the reflection.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="inuseIn" data-only="4" style="left:780px;width:500px"><div class="pt">the surface, turning the beam<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> MilliMirror on its wall, seen close: the base station's beam comes in and its own beam goes out to the window.</p><p><b>How to read it</b> The gold cone and line are the beam from the base station; the pale ones are the beam it sends to the user.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="inuseIn" data-only="4" style="left:780px;width:500px"><div class="pt">the surface, turning the beam<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> MilliMirror on its wall, seen from the side: the base station's beam comes down onto it at 45°, and it sends its own beam straight out to the window (§7.3).</p><p><b>How to read it</b> Gold: the beam in. Blue: MilliMirror's beam out, along its normal. Dashed: where a flat mirror would send it, 45° down.</p></div></div>
   <div class="panel shown helped rowp" data-panel="inusePhone" data-only="2" style="left:780px;width:500px"><div class="pt">the phone in hand<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The user's phone, seen close: indoors, behind the wall, it gets only the control channel.</p><p><b>How to read it</b> The window beside this one shows the data rate the phone gets.</p></div></div>
   <div class="panel helped rowp" data-panel="inuseRate" data-show="2" data-except="6" style="left:1300px;width:500px"><div class="pt">the receiver's data rate<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The indoor receiver's data rate in the paper's outdoor-to-indoor test (60 GHz 802.11ad radios), without and with the surface.</p><p><b>How to read it</b> Without the surface only the 23 Mbps control channel was left; with it the link averaged 770 Mbps.</p></div></div>
   <div class="capsule" data-phases='["Click: the base station, the user, the surface, then a place to use it","A 5G base station outside: the building blocks its beam","Indoors, the phone gets almost nothing","A thin printed surface on the wall","It sends the beam through the window: the link is back","No power, no wires, no control link","Where it could help: a meeting room"]'></div>
@@ -1756,15 +1756,14 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
       <li data-step="5" data-at="panel:seeFov"><button type="button" class="n" aria-label="Back to step 5">5</button><span><span class="ours" title="Our words, not the paper’s">Its main lobe holds within 4 dB up to about 70°</span></span></li>
     </ol>
     <div class="ros">
-      <div class="ro"><span>Beam direction ψ <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="dir">&ndash;</b></div>
-      <div class="ro"><span>Main lobe, 64 × 64 cuboids <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
-      <div class="ro"><span>Plate, same angle <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="plate">&ndash;</b></div>
+      <div class="ro"><span>Beam direction <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="dir">&ndash;</b></div>
+      <div class="ro"><span>Beam strength (main lobe) <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
     </div>
   </div>
-  <div class="panel shown helped rowp" data-panel="seeThick" data-except="5" style="left:780px;width:260px"><div class="pt">thickness map<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> Each cuboid's thickness, seen from the front: the stripes are the steps on its back that turn the reflection.</p><p><b>How to read it</b> Light is thick and dark is thin, from 0.4 to 1.95 mm; the stripes get closer as the beam turns further.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="seeCut" style="left:1060px;width:460px"><div class="pt">reflection vs angle<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> How strongly the surface reflects toward each angle ψ: its peak follows the design angle, where a metal plate reflects little.</p><p><b>How to read it</b> ψ: the angle from straight out (0°); blue: MilliMirror; grey dashed: a metal plate of the same size; dots: peaks of angles already swept.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="seeZoom" style="left:1540px;width:266px"><div class="pt">stacks, closer<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above tip-right" role="tooltip"><p><b>It shows</b> The back from behind: copper under each cuboid, at its own depth; at the first click a fan design's, its blocks stepping both ways.</p><p><b>How to read it</b> × is how much closer than the scene; each copper tile is one cuboid, 1.25 mm wide, drawn 8 times thicker.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="seeFov" data-only="5" style="left:780px;width:260px"><div class="pt">main lobe, 10–80°<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> Each design's main lobe against its angle, as in Fig. 6(c): within about 4 dB of the 10° beam out to 70°, then it falls.</p><p><b>How to read it</b> Across: the design angle; up: dB from the 10° beam; line: this model; rings: the paper's HFSS points; dashed: 4 dB down.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="seeThick" data-only="4" style="left:1300px;width:500px"><div class="pt">thickness map<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> Each cuboid's thickness, seen from the front: the stripes are the steps on its back that turn the reflection.</p><p><b>How to read it</b> Light is thick and dark is thin, from 0.4 to 1.95 mm; the stripes get closer as the beam turns further.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="seeCut" style="left:780px;width:500px"><div class="pt">reflection vs angle<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> How strongly the surface reflects toward each angle ψ: its peak follows the design angle, where a metal plate reflects little.</p><p><b>How to read it</b> ψ: the angle from straight out (0°); blue: MilliMirror; grey dashed: a metal plate of the same size; dots: peaks of angles already swept.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="seeZoom" data-only="2" style="left:1300px;width:500px"><div class="pt">stacks, closer<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The back from behind: copper under each cuboid, at its own depth; at the first click a fan design's, its blocks stepping both ways.</p><p><b>How to read it</b> × is how much closer than the scene; each copper tile is one cuboid, 1.25 mm wide, drawn 8 times thicker.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="seeFov" data-only="5" style="left:1300px;width:500px"><div class="pt">main lobe, 10–80°<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> Each design's main lobe against its angle, as in Fig. 6(c): within about 4 dB of the 10° beam out to 70°, then it falls.</p><p><b>How to read it</b> Across: the design angle; up: dB from the 10° beam; line: this model; rings: the paper's HFSS points; dashed: 4 dB down.</p></div></div>
   <div class="capsule"></div>
   <button type="button" class="btn demo">&#9654; Auto demo</button>
 </section>
@@ -1833,14 +1832,12 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
       <li data-step="4" data-at="panel:c1Map"><button type="button" class="n" aria-label="Back to step 4">4</button><span><span class="ours" title="Our words, not the paper’s">The pattern they reach still misses the target</span></span></li>
     </ol>
     <div class="ros">
-      <div class="ro"><span>PSO steps, capped <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="iter">&ndash;</b></div>
-      <div class="ro"><span>PSO time <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="secs">&ndash;</b></div>
-      <div class="ro"><span>PSO main lobe <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
-      <div class="ro"><span>PSO side lobe, median <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="sll">&ndash;</b></div>
+      <div class="ro"><span>PSO search time <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="secs">&ndash;</b></div>
+      <div class="ro"><span>PSO beam strength <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
     </div>
   </div>
-  <div class="panel shown helped rowp" data-panel="conv" style="left:780px;width:440px"><div class="pt">search error<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> How each standard search's error changes: IFT, the iterative Fourier transform, settles at once; PSO, particle swarm optimization, barely moves.</p><p><b>How to read it</b> One line a search; lower is less error, as a share of its first, from 1 to 0.8 here; both axes log.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="c1Map" style="left:1240px;width:566px"><div class="pt">target, patterns<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The objective in the u-v plane and in angles, beside IFT's and PSO's patterns: IFT leaves dark gaps, PSO stays weak.</p><p><b>How to read it</b> Bright is strong; u-v is the plane the searches work in; each angle map is ψ across from straight out, ξ up.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="conv" style="left:780px;width:426px"><div class="pt">search error<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> How each standard search's error changes: IFT, the iterative Fourier transform, settles at once; PSO, particle swarm optimization, barely moves.</p><p><b>How to read it</b> One line a search; lower is less error, as a share of its first, from 1 to 0.8 here; both axes log.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="c1Map" style="left:1226px;width:580px"><div class="pt">target, patterns<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The objective in the u-v plane and in angles, beside IFT's and PSO's patterns: IFT leaves dark gaps, PSO stays weak.</p><p><b>How to read it</b> Bright is strong; u-v is the plane the searches work in; each angle map is ψ across from straight out, ξ up.</p></div></div>
   <div class="capsule"></div>
   <button type="button" class="btn demo">&#9654; Auto demo</button>
 </section>
@@ -1863,16 +1860,13 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
       <div class="choice" role="group" aria-label="Search"><span>Search</span><button type="button" class="pick" data-ctl="method" data-set="0" aria-pressed="false">IFT</button><button type="button" class="pick" data-ctl="method" data-set="1" aria-pressed="false">PSO</button><button type="button" class="pick" data-ctl="method" data-set="2" aria-pressed="true">Autocorrelation</button></div>
     </div>
     <div class="ros reveal" data-step="2">
-      <div class="ro"><span>Search steps <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="iter">&ndash;</b></div>
       <div class="ro"><span>Search time <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="secs">&ndash;</b></div>
-      <div class="ro"><span>Main lobe <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
-      <div class="ro"><span>Side lobe, median <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="sll">&ndash;</b></div>
+      <div class="ro"><span>Beam strength (main lobe) <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
     </div>
   </div>
-  <div class="panel shown helped rowp" data-panel="conv" style="left:780px;width:245px"><div class="pt">search error<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The autocorrelation search keeps cutting its error for some fifty steps; IFT settles at once, and PSO barely moves.</p><p><b>How to read it</b> One line a search; lower is a smaller error, as a share of its first; further right is more steps; both axes log.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="s1Map" style="left:1045px;width:245px"><div class="pt">pattern now<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The chosen search's pattern now: the autocorrelation search fills the dashed box most evenly.</p><p><b>How to read it</b> Bright is strong reflection over ψ, across from straight out, and ξ, up; the dashed box is the wanted main lobe.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="s1Time" style="left:1310px;width:245px"><div class="pt">Table 1 times<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above tip-right" role="tooltip"><p><b>It shows</b> Table 1's times beside this model's: in the paper, the autocorrelation search took the longest to converge.</p><p><b>How to read it</b> Filled bars: the paper's seconds; outlined: this model's steps times its time a step, timed once; each line is ten times the last.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="s1Side" style="left:1575px;width:231px"><div class="pt">side lobes<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above tip-right" role="tooltip"><p><b>It shows</b> Side-lobe levels over the whole visible plane (Fig. 5(h)): PSO's sit highest, the other two close, as in the paper.</p><p><b>How to read it</b> For each level across, the share of points outside the box at or under it; this model's deepest run lower than the paper's.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="conv" style="left:780px;width:500px"><div class="pt">search error<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The autocorrelation search keeps cutting its error for some fifty steps; IFT settles at once, and PSO barely moves.</p><p><b>How to read it</b> One line a search; lower is a smaller error, as a share of its first; further right is more steps; both axes log.</p></div></div>
+  <div class="panel helped rowp" data-panel="s1Map" data-show="3" data-except="4" style="left:1300px;width:500px"><div class="pt">pattern now<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The chosen search's pattern now: the autocorrelation search fills the dashed box most evenly.</p><p><b>How to read it</b> Bright is strong reflection over ψ, across from straight out, and ξ, up; the dashed box is the wanted main lobe.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="s1Time" data-only="4" style="left:1300px;width:500px"><div class="pt">Table 1 times<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> Table 1's times beside this model's: in the paper, the autocorrelation search took the longest to converge.</p><p><b>How to read it</b> Filled bars: the paper's seconds; outlined: this model's steps times its time a step, timed once; each line is ten times the last.</p></div></div>
   <div class="capsule"></div>
 </section>
 
@@ -1890,9 +1884,8 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
       <li data-step="4" data-at="panel:cdf"><button type="button" class="n" aria-label="Back to step 4">4</button><span><span class="ours" title="Our words, not the paper’s">The curve shows how uneven the lobe is</span></span></li>
     </ol>
     <div class="ros">
-      <div class="ro"><span>Nulls in main lobe <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="nulls">&ndash;</b></div>
-      <div class="ro"><span>Main-lobe spread (std. dev.) <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="spread">&ndash;</b></div>
-      <div class="ro"><span>Main lobe level <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
+      <div class="ro"><span>Nulls in the main lobe <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="nulls">&ndash;</b></div>
+      <div class="ro"><span>Beam strength (main lobe) <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
     </div>
   </div>
   <div class="panel shown helped rowp" data-panel="c2Map" style="left:780px;width:540px"><div class="pt">target and result<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The target beside the 2-D autocorrelation result: its main lobe still has nulls, ringed, where the reflection drops sharply.</p><p><b>How to read it</b> Bright is strong reflection over ψ across and ξ up; the dashed box is the main lobe; rings mark points 10 dB under its mean.</p></div></div>
@@ -1911,21 +1904,20 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
     <ol class="guide">
       <li data-step="1" data-at="panel:strips"><button type="button" class="n" aria-label="Back to step 1">1</button><span><span class="ours" title="Our words, not the paper’s">New: two 1-D searches, one per side</span> <span class="pq pcite" data-src="§3.2" data-pq="we apply the 1D version of the autocorrelation method to find the optimal phase shifts"></span></span></li>
       <li data-step="2" data-at="lab:surface"><button type="button" class="n" aria-label="Back to step 2">2</button><span><span class="ours" title="Our words, not the paper’s">Each cuboid adds its row's and column's phase</span> <span class="pq pcite" data-src="§3.2" data-pq="the phase shift of each MBDC is determined"></span></span></li>
-      <li data-step="3" data-at="panel:s2Map"><button type="button" class="n" aria-label="Back to step 3">3</button><span><span class="ours" title="Our words, not the paper’s">A flat main lobe: no nulls, no long tail</span></span></li>
+      <li data-step="3" data-at="panel:s2Map"><button type="button" class="n" aria-label="Back to step 3">3</button><span><span class="ours" title="Our words, not the paper’s">A flat main lobe: no nulls</span></span></li>
       <li data-step="4" class="turn" data-at="ctl:decompose"><button type="button" class="n" aria-label="Back to step 4">4</button><span><b class="yt">Your turn</b> <span class="ours" title="Our words, not the paper’s">Switch 1-D and 2-D; compare the nulls</span></span></li>
     </ol>
     <div class="controls reveal" data-step="4">
       <button type="button" class="switch" data-ctl="decompose" aria-pressed="true"><i></i>1-D decomposition</button>
     </div>
     <div class="ros reveal" data-step="3">
-      <div class="ro"><span>Nulls in main lobe <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="nulls">&ndash;</b></div>
-      <div class="ro"><span>Main-lobe spread (std. dev.) <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="spread">&ndash;</b></div>
-      <div class="ro"><span>Main lobe level <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
+      <div class="ro"><span>Nulls in the main lobe <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="nulls">&ndash;</b></div>
+      <div class="ro"><span>Beam strength (main lobe) <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
     </div>
   </div>
-  <div class="panel shown helped rowp" data-panel="strips" style="left:780px;width:330px"><div class="pt">phase strips<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> Two 1-D phase strips, one along each side: each cuboid takes their sum, so one 2-D search becomes two 1-D ones.</p><p><b>How to read it</b> Colour is phase, 0 to 360°; the ringed cuboid adds its row's phase from the left strip and its column's from the top.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="s2Map" style="left:1130px;width:350px"><div class="pt">pattern now<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The 1-D decomposition's pattern: a flat main lobe with no nulls, a little lower than the 2-D one.</p><p><b>How to read it</b> Bright is strong reflection over ψ across and ξ up; the dashed box is the main lobe; rings mark any nulls.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="cdf" style="left:1500px;width:306px"><div class="pt">main-lobe levels<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above tip-right" role="tooltip"><p><b>It shows</b> The decomposition's levels bunch together with no long tail, unlike the 2-D search's.</p><p><b>How to read it</b> For each level across, the line gives the share of main-lobe points at or below it; steep means even.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="strips" data-except="4" style="left:780px;width:500px"><div class="pt">phase strips<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> Two 1-D phase strips, one along each side: each cuboid takes their sum, so one 2-D search becomes two 1-D ones.</p><p><b>How to read it</b> Colour is phase, 0 to 360°; the ringed cuboid adds its row's phase from the left strip and its column's from the top.</p></div></div>
+  <div class="panel helped rowp" data-panel="s2Map" data-show="3" style="left:1300px;width:500px"><div class="pt">pattern now<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The 1-D decomposition's pattern: a flat main lobe with no nulls, a little lower than the 2-D one.</p><p><b>How to read it</b> Bright is strong reflection over ψ across and ξ up; the dashed box is the main lobe; rings mark any nulls.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="cdf" data-only="4" style="left:780px;width:500px"><div class="pt">main-lobe levels<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The decomposition's levels bunch together with no long tail, unlike the 2-D search's.</p><p><b>How to read it</b> For each level across, the line gives the share of main-lobe points at or below it; steep means even.</p></div></div>
   <div class="capsule"></div>
 </section>
 
@@ -1944,13 +1936,11 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
     </ol>
     <div class="ros">
       <div class="ro"><span>Frequency now <i class="pdot ill" role="img" title="the input you give" aria-label="input"></i></span><b data-ro="freq">&ndash;</b></div>
-      <div class="ro"><span>Beam peak, 8 × 8 cm <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="peak">&ndash;</b></div>
-      <div class="ro"><span>RCS at 45° <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="at45">&ndash;</b></div>
-      <div class="ro est"><span>Largest diagonal now <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="dmax">&ndash;</b></div>
+      <div class="ro"><span>Beam peak <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="peak">&ndash;</b></div>
     </div>
   </div>
-  <div class="panel shown helped rowp" data-panel="squint" style="left:780px;width:516px"><div class="pt">size against band<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The paper's picture of beam squint, and the largest surface a band allows: this 8 × 8 cm surface is too large for 57–71 GHz.</p><p><b>How to read it</b> Left: the signals meet the diagonal d at the angles γi and γr; right: a bar short of the dashed line means the beam drifts.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="c3Cut" style="left:1316px;width:496px"><div class="pt">RCS against angle<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above tip-right" role="tooltip"><p><b>It shows</b> How strongly the surface reflects toward each angle: at 64 GHz the beam hits 45°, but at 57 or 71 GHz it misses.</p><p><b>How to read it</b> Thick line: the frequency now; thin: 64, 57 and 71 GHz; dashed: the 45° target; ring: the paper's −17 dBsm at the edges.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="squint" style="left:1300px;width:500px"><div class="pt">size against band<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The paper's picture of beam squint, and the largest surface a band allows: this 8 × 8 cm surface is too large for 57–71 GHz.</p><p><b>How to read it</b> Left: the signals meet the diagonal d at the angles γi and γr; right: a bar short of the dashed line means the beam drifts.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="c3Cut" style="left:780px;width:500px"><div class="pt">RCS against angle<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> How strongly the surface reflects toward each angle: at 64 GHz the beam hits 45°, but at 57 or 71 GHz it misses.</p><p><b>How to read it</b> Thick line: the frequency now; thin: 64, 57 and 71 GHz; dashed: the 45° target; ring: the paper's −17 dBsm at the edges.</p></div></div>
   <div class="capsule"></div>
   <button type="button" class="btn demo">&#9654; Auto demo</button>
 </section>
@@ -1974,15 +1964,14 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
       <label class="slider"><span>Frequency</span><input type="range" data-ctl="freq" min="57" max="71" step="0.1" value="64"><output data-val="freq" data-fmt="{v.1} GHz">64.0 GHz</output></label>
     </div>
     <div class="ros reveal" data-step="4">
-      <div class="ro"><span>Frequency now <i class="pdot ill" role="img" title="the input you give" aria-label="input"></i></span><b data-ro="freq">&ndash;</b></div>
-      <div class="ro"><span>RCS at 45° <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="at45">&ndash;</b></div>
-      <div class="ro"><span>Lowest at 45°, 57–71 GHz <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="worst">&ndash;</b></div>
+      <div class="ro"><span>Beam at 45°, now <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="at45">&ndash;</b></div>
+      <div class="ro"><span>Weakest at 45°, 57–71 GHz <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="worst">&ndash;</b></div>
     </div>
   </div>
-  <div class="panel shown helped rowp" data-panel="s3Uv" style="left:780px;width:376px"><div class="pt">objective in û, v̂<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The design's main lobe in û and v̂: made wideband, it covers the 45° target of every frequency; made narrowband, only 64 GHz's.</p><p><b>How to read it</b> Up: v̂, where 45° falls at each frequency; small boxes: each frequency's target; filled box: the design's lobe; bold box: the frequency now.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="s3Cut" style="left:1176px;width:360px"><div class="pt">RCS against angle<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> How strongly the surface reflects toward each angle: the wideband design keeps 45° in its beam from 57 to 71 GHz.</p><p><b>How to read it</b> Thick line: the frequency now; thin: 64, 57 and 71 GHz; dashed: the 45° target; ring: the paper's 1 dBsm over the band.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="s3Phase" data-only="1" style="left:1556px;width:256px"><div class="pt">block phase error<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above tip-right" role="tooltip"><p><b>It shows</b> A block's phase at 57, 61, 67 and 71 GHz, against its phase at 64 GHz: most errors stay within 20°.</p><p><b>How to read it</b> Across: the block's thickness, up to half a wavelength in the plastic; up: the error in degrees; shaded: within 20°.</p></div></div>
-  <div class="panel helped rowp" data-panel="s3Field" data-show="5" style="left:1556px;width:256px"><div class="pt">field test at 45°<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above tip-right" role="tooltip"><p><b>It shows</b> The paper's field test at 45° on three channels: the wideband sample stays strong on all three, the narrowband one only on its own channel.</p><p><b>How to read it</b> Outlined bars: the narrowband sample (385, 2502.5, 770 Mbps), filled: the wideband one, its Mbps above; short bars: the model; dashed: −68 dBm.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="s3Uv" style="left:780px;width:500px"><div class="pt">objective in û, v̂<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The design's main lobe in û and v̂: made wideband, it covers the 45° target of every frequency; made narrowband, only 64 GHz's.</p><p><b>How to read it</b> Up: v̂, where 45° falls at each frequency; small boxes: each frequency's target; filled box: the design's lobe; bold box: the frequency now.</p></div></div>
+  <div class="panel helped rowp" data-panel="s3Cut" data-show="2" data-except="5" style="left:1300px;width:500px"><div class="pt">RCS against angle<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> How strongly the surface reflects toward each angle: the wideband design keeps 45° in its beam from 57 to 71 GHz.</p><p><b>How to read it</b> Thick line: the frequency now; thin: 64, 57 and 71 GHz; dashed: the 45° target; ring: the paper's 1 dBsm over the band.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="s3Phase" data-only="1" style="left:1300px;width:500px"><div class="pt">block phase error<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> A block's phase at 57, 61, 67 and 71 GHz, against its phase at 64 GHz: most errors stay within 20°.</p><p><b>How to read it</b> Across: the block's thickness, up to half a wavelength in the plastic; up: the error in degrees; shaded: within 20°.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="s3Field" data-only="5" style="left:1300px;width:500px"><div class="pt">field test at 45°<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The paper's field test at 45° on three channels: the wideband sample stays strong on all three, the narrowband one only on its own channel.</p><p><b>How to read it</b> Outlined bars: the narrowband sample (385, 2502.5, 770 Mbps), filled: the wideband one, its Mbps above; short bars: the model; dashed: −68 dBm.</p></div></div>
   <div class="capsule"></div>
 </section>
 
@@ -2000,13 +1989,12 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
       <li data-step="4" data-at="ro:perr"><button type="button" class="n" aria-label="Back to step 4">4</button><span><span class="ours" title="Our words, not the paper’s">Each error moves the phase off its target</span></span></li>
     </ol>
     <div class="ros">
-      <div class="ro"><span>Largest phase error, 64 × 64 <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i> <i class="ppill" title="measured by the authors">paper about 14.5° per 0.1 mm</i></span><b data-ro="perr">&ndash;</b></div>
-      <div class="ro"><span>Main lobe, fan beam <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
-      <div class="ro"><span>ε tried (made for 2.5) <i class="pdot ill" role="img" title="the input you give" aria-label="input"></i></span><b data-ro="eps">&ndash;</b></div>
+      <div class="ro"><span>Largest phase error <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i> <i class="ppill" title="measured by the authors">paper about 14.5° per 0.1 mm</i></span><b data-ro="perr">&ndash;</b></div>
+      <div class="ro"><span>ε tried (designed for 2.5) <i class="pdot ill" role="img" title="the input you give" aria-label="input"></i></span><b data-ro="eps">&ndash;</b></div>
     </div>
   </div>
-  <div class="panel shown helped rowp" data-panel="section" style="left:780px;width:516px"><div class="pt">a row of blocks, cut open<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> Eight blocks cut open: each block's thickness sets the phase it gives, so a printed thickness off its target moves the phase.</p><p><b>How to read it</b> Grey: the plastic blocks over their metal; above each, its target phase dashed, the phase it gives solid, and the gap between them marked.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="c4Phase" style="left:1316px;width:496px"><div class="pt">phase against thickness<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above tip-right" role="tooltip"><p><b>It shows</b> The phase a block gives at each thickness: the printer's steps and a wrong ε move each block's phase off its target.</p><p><b>How to read it</b> Thin line: the ε assumed; thick: the print's own; dots: the 0.1 mm steps; rings: the paper's simulation; short bar: one block's error.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="section" style="left:780px;width:500px"><div class="pt">a row of blocks, cut open<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> Eight blocks cut open: each block's thickness sets the phase it gives, so a printed thickness off its target moves the phase.</p><p><b>How to read it</b> Grey: the plastic blocks over their metal; above each, its target phase dashed, the phase it gives solid, and the gap between them marked.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="c4Phase" style="left:1300px;width:500px"><div class="pt">phase against thickness<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The phase a block gives at each thickness: the printer's steps and a wrong ε move each block's phase off its target.</p><p><b>How to read it</b> Thin line: the ε assumed; thick: the print's own; dots: the 0.1 mm steps; rings: the paper's simulation; short bar: one block's error.</p></div></div>
   <div class="capsule"></div>
   <button type="button" class="btn demo">&#9654; Auto demo</button>
 </section>
@@ -2030,14 +2018,12 @@ a.ppill.kb:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--mea
       <label class="slider"><span>Minimum thickness δt</span><input type="range" data-ctl="minT" min="0.4" max="1.4" step="0.1" value="0.4"><output data-val="minT" data-fmt="{v.1} mm">0.4 mm</output></label>
     </div>
     <div class="ros reveal" data-step="5">
-      <div class="ro"><span>Specular, 60.48 GHz <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="sllSpec">&ndash;</b></div>
-      <div class="ro"><span>Main lobe, 60.48 GHz <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
-      <div class="ro"><span>Specular, 57 GHz <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="spec57">&ndash;</b></div>
-      <div class="ro"><span>Cost, 10 × 10 cm² <i class="pdot paper" role="img" title="measured by the authors" aria-label="paper"></i> <i class="ppill" title="as the paper gives it">PCB array $200</i></span><b data-ro="cost">$15.3</b></div>
+      <div class="ro"><span>Mirror-direction side lobe <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="sllSpec">&ndash;</b></div>
+      <div class="ro"><span>Beam strength (main lobe) <i class="pdot sim" role="img" title="simulated by the model" aria-label="simulated"></i></span><b data-ro="mll">&ndash;</b></div>
     </div>
   </div>
-  <div class="panel shown helped rowp" data-panel="section" style="left:780px;width:516px"><div class="pt">the recipe, cut open<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The recipe cut open: blocks from 0.4 mm in 0.1 mm steps, then copper and a seal; 15 µm of copper stops the wave.</p><p><b>How to read it</b> Left: a row of blocks; right: the back's thin films, closer, with the wave's strength dying away inside the copper.</p></div></div>
-  <div class="panel shown helped rowp" data-panel="s4Cut" style="left:1316px;width:496px"><div class="pt">RCS against angle, fan beam<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above tip-right" role="tooltip"><p><b>It shows</b> The paper's simulation finds a strong specular lobe the model, at 60.48 GHz, does not make; at 57 GHz thicker blocks raise the model's own.</p><p><b>How to read it</b> Shaded: the main lobe; dashed: the specular direction, 0°; small plot: the paper's side lobe at 0° and the model's at 57 GHz, against δt.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="section" style="left:780px;width:500px"><div class="pt">the recipe, cut open<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The recipe cut open: blocks from 0.4 mm in 0.1 mm steps, then copper and a seal; 15 µm of copper stops the wave.</p><p><b>How to read it</b> Left: a row of blocks; right: the back's thin films, closer, with the wave's strength dying away inside the copper.</p></div></div>
+  <div class="panel shown helped rowp" data-panel="s4Cut" style="left:1300px;width:500px"><div class="pt">RCS against angle, fan beam<button type="button" class="tip" aria-label="How to read this window">i</button></div><canvas></canvas><div class="wtip tip-above" role="tooltip"><p><b>It shows</b> The paper's simulation finds a strong specular lobe the model, at 60.48 GHz, does not make; at 57 GHz thicker blocks raise the model's own.</p><p><b>How to read it</b> Shaded: the main lobe; dashed: the mirror direction, 0°; blue: the model with its plastic blocks, red: without them (grooves in the metal), gold: the paper.</p></div></div>
   <div class="capsule"></div>
 </section>
 
@@ -6364,23 +6350,57 @@ block(mmPlateBlock({ name: "plate" }));
 block(mmRelayBlock({ name: "relay" }));
 block(mmPcbBlock({ name: "pcb" }));
 // the in-use scene (Fig. 1): the 5G base station (the library's Cell Tower), the building across the court, the room
-const SCN_TOWER = block(mmTowerBlock({ name: "tower", at: SCN.site.tower, model: "OBJ-cell_tower" }));
+// (16 m tall, assumed: its antennas 45° above the surface on the facade, its foot behind the room; below)
+const SCN_TOWER = block(mmTowerBlock({ name: "tower", at: SCN.site.tower, model: "OBJ-cell_tower", height: 1600 }));
 block(mmFacadeBlock({ name: "facade", at: SCN.site.facade, face: 180, size: SCN.site.facadeSize }));
-block(roomBlock({ name: "bldg", at: SCN.site.room.at, size: SCN.site.room.size, wall: "concrete", floor: "floorboard", window: SCN.site.win, door: false, open: ["front"], ceiling: false, used: ["right", "back"] }));
 // the person in the room (the library's adult), looking at the phone in its right hand
 const SCN_PERSON = block(figureBlock({ name: "person", model: { id: "HUM-adult" }, at: SCN.site.person, face: 0, pose: { base: "stand", bones: { upperarm_r: [0.3, -1, 0.1], lowerarm_r: [1, 0.75, -0.3], hand_r: [1, 0.55, -0.25] } } }));
+// the phone lies in that hand (Leonard 2026-12-04: "Phone is not in the person's hand"): the hand's own frame from its
+// joints, a from the wrist to the middle finger's knuckle, l across the knuckles toward the index (the thumb's side),
+// n = l × a out of the palm (a right hand; flipped if the thumb's tip lies on the other side); the phone's back on the
+// palm, its long side along the hand from just past the wrist, its screen facing out of the palm (SCN.site.phoneN, phoneA)
 {
-  const P = SCN_PERSON.parts, w = P.joint("hand_r"), e = P.joint("lowerarm_r"), u = [w[0] - e[0], w[1] - e[1], w[2] - e[2]], L = Math.hypot(...u) || 1;
-  SCN.site.phone = [w[0] + (u[0] / L) * 8, w[1] + (u[1] / L) * 8 + 4, w[2] + (u[2] / L) * 8];
-  // the surface on the building's front where the line from the phone through the window meets it (Fig. 1: it
-  // reflects the base station's beam in at the window), its front toward −x, the court
-  const p = SCN.site.phone, q = SCN.site.window, x = SCN.site.facade[0] - 0.3, s = (x - p[0]) / (q[0] - p[0]);
-  SCN.site.mirrorAt = [x, p[1] + s * (q[1] - p[1]), p[2] + s * (q[2] - p[2])];
+  const P = SCN_PERSON.parts, J = (n) => P.joint(n), sub = (p, q) => [p[0] - q[0], p[1] - q[1], p[2] - q[2]], unit = (v) => { const l = Math.hypot(...v) || 1; return v.map((x) => x / l); };
+  const cross = (p, q) => [p[1] * q[2] - p[2] * q[1], p[2] * q[0] - p[0] * q[2], p[0] * q[1] - p[1] * q[0]], dot = (p, q) => p[0] * q[0] + p[1] * q[1] + p[2] * q[2];
+  const w = J("hand_r"), a = unit(sub(J("middle_01_r"), w)), l0 = sub(J("index_01_r"), J("pinky_01_r"));
+  let n = unit(cross(l0, a)); if (dot(sub(J("thumb_03_r"), w), n) < 0) n = n.map((x) => -x);
+  const l = unit(cross(a, n)).map((x) => (dot(cross(a, n), l0) < 0 ? -x : x)); // (toward the index)
+  const palm = 2.4, half = 0.41, along = 6.6, side = -1.2; // cm: the palm's flesh and the fingers under the phone's back, its half thickness, its middle past the wrist and toward the little finger (the thumb over its edge)
+  SCN.site.phone = [0, 1, 2].map((i) => w[i] + a[i] * along + n[i] * (palm + half) + l[i] * side);
+  SCN.site.phoneN = n; SCN.site.phoneA = a;
+  // §7.3 (Fig. 12(b), 19), the outdoor-to-indoor test: the surface "has an elevation angle of 45° relative to the Tx",
+  // "receives signals incident at ψ = 0°, ξ = −45° and generates a reflect fan beam (0°, 0°, 20°, 2°)", and "The center
+  // of the Rx trace is at the direction of the center of MilliMirror's fan beam, i.e., ψ = 0°, ξ = 0°" (the Rx "8.3 m
+  // away from the sample and besides the window"). So: the surface on the facade straight across from the phone, at
+  // its height, its front toward −x (its normal, ψ = 0°, ξ = 0°, runs through the window to the phone); the window on
+  // that line; the base station's antennas in the plane of the normal, 45° above it (its foot behind the room)
+  const p = SCN.site.phone, x = SCN.site.facade[0] - 0.3;
+  SCN.site.mirrorAt = [x, p[1], p[2]];
   SCN.site.mirrorFace = 180;
+  SCN.site.win.at = Math.round(p[2]); SCN.site.window[2] = Math.round(p[2]);
+  const D = 0.92 * SCN_TOWER.parts.height - p[1];
+  SCN.site.tower[0] = x - D; SCN.site.tower[2] = p[2]; // (in place: the tower block holds this array)
   SCN.site.towerTop = SCN_TOWER.parts.top({ towerAt: SCN.site.tower });
 }
-// the phone (the library's P02), upright in the hand, its screen toward the person; `tone` lights its screen
-block(phoneBlock({ body: [0.82, 14.85, 7.48], glass: [14.2, 7], at: SCN.site.phone, speaker: [SCN.site.phone[0] - 0.6, SCN.site.phone[1] + 1, SCN.site.phone[2]], mics: [], shown: [], model: { id: "P02", turn: [["y", -90]] } }));
+// the user's room, its window on the surface's normal (above)
+block(roomBlock({ name: "bldg", at: SCN.site.room.at, size: SCN.site.room.size, wall: "concrete", floor: "floorboard", window: SCN.site.win, door: false, open: ["front"], ceiling: false, used: ["right", "back"] }));
+// the phone (the library's P02) in the hand: phoneBlock draws it upright, its screen toward −x (turn y −90°, its origin
+// the bottom's middle); here that model is turned so its screen faces n, out of the palm, and its long side runs along
+// the hand (a), its back on the palm; `tone` lights its screen
+{
+  const pc = SCN.site.phone, n = SCN.site.phoneN, a = SCN.site.phoneA, PH = 14.85;
+  const pb = phoneBlock({ body: [0.82, PH, 7.48], glass: [14.2, 7], at: pc, speaker: pc.map((v, i) => v + n[i] * 0.6), mics: [], shown: [], model: { id: "P02", turn: [["y", -90]] } });
+  block({ ...pb, build(W) {
+    const r = pb.build(W);
+    if (r.lib) {
+      const X = new THREE.Vector3(...n).negate(), Y = new THREE.Vector3(...a), Z = new THREE.Vector3().crossVectors(X, Y).normalize();
+      Y.crossVectors(Z, X).normalize(); // (a made square to n)
+      r.lib.group.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(X, Y, Z));
+      r.lib.group.position.set(pc[0] - Y.x * PH / 2, pc[1] - Y.y * PH / 2, pc[2] - Y.z * PH / 2);
+    }
+    return r;
+  } });
+}
 block({ state: () => ({ phone: 0 }) }); // (hidden unless a page shows it: phoneBlock's own default is shown)
 // one MBDC (Fig. 2(a)), drawn larger where a page asks
 block(mmCellBlock({ name: "cell" }));
@@ -6512,9 +6532,12 @@ const L1_V = {
 // (the tower's antennas under the capsule's line, the room at the bottom, the building across the court at the right,
 // its front at an angle, clear of the windows' row, its far edge just past the surface and inside the frame's right
 // edge: L1_FACADE) and the room close
+// (2026-12-04: the site laid out as §7.3's test, the tower 16 m behind the room in the plane of the surface's normal:
+// the street seen more from the side, so the tower stands clear left of the room and the base station's 45° path
+// down to the surface reads at its slope; all of it, the tower's antennas to the room's floor, in the demo area)
 const L1_SITE_V = {
-  street: { at: [0, 245, -940], az: -0.45, el: 0.04, d: 4800, sx: 1230, sy: 480 },
-  room: { at: [-180, -15, -40], az: 0.3, el: 0.22, d: 1450, sx: 1300, sy: 420 },
+  street: { at: [-160, 581, -58], az: -0.35, el: 0.04, d: 6800, sx: 1305, sy: 480 },
+  room: { at: [-180, -15, 47], az: 0.3, el: 0.22, d: 1450, sx: 1300, sy: 420 }, // (z 47: the window now at the phone's z, −47, so the room's middle, z 0, stays where it was in this view)
 };
 function L1_siteView(s, v = L1_SITE_V.street) {
   if (!s) return L1_view(L1_fieldAt(), [0.5, 0.45, 0.74], 900);
@@ -6619,7 +6642,7 @@ function L1_inuseK(step) {
 // the text column, the capsule and the windows' row; the tower and the user's room stand behind the camera.
 const L1_NEAR = {
   surface: { w: [0.9, -0.3, 0.2], d: 90, sx: 1290, sy: 450, wall: [30, 22, 12], off: [0, 0] }, // MilliMirror, the PCB board (10 cm)
-  relay: { w: [0.85, 0.35, 0.3], d: 240, sx: 1680, sy: 320, wall: [44, 40, 12], off: [-12, 2] }, // its cable down clear of motivWhere
+  relay: { w: [0.85, 0.35, 0.3], d: 240, sx: 1750, sy: 320, wall: [44, 40, 12], off: [-12, 2] }, // its cable down clear of motivWhere (sx 1750: with the surface at the phone's height, §7.3, the cable's foot came into the frame over that window)
   plate: { w: [0.9, -0.3, 0.2], d: 380, sx: 1290, sy: 440, wall: [124, 96, 20], off: [0, 0] }, // 80 cm
 };
 function L1_near(S, s, at, v) {
@@ -6637,8 +6660,8 @@ const L1_O2I = { without: -71, with: -66 };
 // the frame's right edge in the street view. Its front from 6.9 m to one side of the surface to 40 cm past it (the
 // 80 cm plate on it), 7 m tall, 40 cm deep (its depth runs toward the frame's edge in this view).
 const L1_FACADE = { left: 690, right: 40, height: 700, depth: 40 };
-function L1_street(S, s) {
-  S.facade = 1; S.bldg = 1; S.tower = 1; if (s && s.tower) S.towerAt = s.tower;
+function L1_street(S, s, room = false) {
+  S.facade = 1; S.bldg = 1; S.tower = room ? 0 : 1; if (s && s.tower) S.towerAt = s.tower; // (the room seen close: the tower, 45° up from the surface across the court, stands right behind the room, so it is left out there; the blocked path still comes down from its antennas)
   if (s && s.mirror) {
     const F = L1_FACADE, foot = L1_sub(s.mirror, L1_mul(L1_front(s.face), 0.3)); // the front's plane, under the surface
     S.facadeAt = L1_add([foot[0], 0, foot[2]], L1_mul(L1_chainY(s.face), (F.right - F.left) / 2));
@@ -6672,20 +6695,35 @@ function L1_zoomFrom() {
 // the zoom at the beam's step: the window and the user, from the room's open side, the beam coming in to the phone
 // the zoom at the beam's step: MilliMirror on its wall turning the beam, from in front of it, beside and above (its
 // beams in from the base station and out to the window run through it); the street holds the whole path
+// (Leonard 2026-12-04: "That doesn't look like a beam reflection": seen from in front, the beam in and the beam out
+// both ran into the surface's face. Now it is seen from the side, square to the plane the two beams lie in (§7.3: the
+// Tx in the plane of the normal, ψ = 0°): the gold beam comes down at 45° (ξ = −45°), MilliMirror's beam leaves
+// straight out along its normal (ξ = 0°), and the dashed line is where a flat mirror would send it, 45° down; beads
+// run along each beam the way the wave goes: L1_turnPaths)
 const L1_IN = {
   kind: "zoom",
-  at: L1_safe("inuseIn", () => { const s = L1_site(); return s ? s.mirror : L1_fieldAt(); }, [650, 200, 270]),
-  size: 40, // cm across: the 10 cm surface about 125 px
-  from: L1_safe("inuseIn", () => { const s = L1_site(), f = s ? s.face : 180; return L1_unit(L1_sum(L1_mul(L1_front(f), 0.9), L1_mul(L1_chainY(f), -0.3), [0, 0.2, 0])); }, [-0.9, 0.2, -0.3]),
+  at: L1_safe("inuseIn", () => { const s = L1_site(); return s ? L1_add(s.mirror, L1_mul(L1_front(s.face), 9)) : L1_fieldAt(); }, [650, 200, 270]),
+  size: 56, // cm across: the beams 26 cm long each side of the 10 cm surface
+  from: L1_safe("inuseIn", () => { const s = L1_site(), f = s ? s.face : 180; return L1_unit(L1_sum(L1_mul(L1_chainY(f), 0.92), L1_mul(L1_front(f), 0.3), [0, 0.12, 0])); }, [-0.3, 0.12, -0.92]),
   fov: 20,
-  note: "MilliMirror on its wall: the beam in, its own beam out to the window",
+  note: "seen from the side: in at 45°, out at 0°; dashed: a mirror's 45°",
 };
+// the surface turning the beam, at close scale (the zoom above): the base station's beam in along inDir, its own beam
+// out along outDir, and the mirror direction (the incoming direction reflected about the surface's normal), each len cm
+function L1_turnPaths(S, s, inDir, outDir, len = 26) {
+  const n = L1_front(s.face), v = L1_mul(inDir, -1), spec = L1_sub(v, L1_mul(n, 2 * L1_dot(v, n)));
+  S.paths.scnIncN = { pts: [L1_add(s.mirror, L1_mul(inDir, len)), s.mirror] };
+  S.paths.scnReflN = { pts: [s.mirror, L1_add(s.mirror, L1_mul(outDir, len))] };
+  S.paths.scnSpecN = { pts: [s.mirror, L1_add(s.mirror, L1_mul(L1_unit(spec), len * 0.8))] };
+}
 // the zoom on the user's phone in hand (inuse's user step, terms 01): from the room's open side, as the room is seen
 const L1_PHONE = {
   kind: "zoom",
   at: L1_safe("phone", () => { const s = L1_site(); return s ? s.phone : L1_fieldAt(); }, [-240, 130, -50]),
   size: 36, // cm across: the 15 cm phone about 200 px
-  from: L1_safe("phone", () => [0.287, 0.218, 0.933], [0.287, 0.218, 0.933]),
+  // (from the screen's side, n, out of the palm, and from before and above the hand: the phone seen lying in the palm,
+  // the fingers along its edge; the room's open side shows the back of the hand)
+  from: L1_safe("phone", () => { const n = L1_scn() && SCN.site && SCN.site.phoneN; return n ? L1_unit(L1_sum(L1_mul(n, 0.8), [0.4, 0.35, 0])) : [0.287, 0.218, 0.933]; }, [0.287, 0.218, 0.933]),
   fov: 20,
   note: "the phone in hand",
 };
@@ -6696,7 +6734,7 @@ function L1_inuse(S, ctx) {
   const k = L1_inuseK(ctx.step), s = L1_site();
   if (k === 4) { S.show3d = 0; return; } // the Sensing World's room stands in the scene's place
   S.cam = L1_siteView(s, k === 1 ? L1_SITE_V.room : L1_SITE_V.street);
-  L1_street(S, s);
+  L1_street(S, s, k === 1);
   if (!s || k < 0) return; // (a capsule's opening step: the street at rest)
   const ctrl = `${SPEC_V.ctrlRate} Mbps: control channel only`;
   S.towerOn = 1; S.person = 1; S.phone = 1;
@@ -6711,8 +6749,8 @@ function L1_inuse(S, ctx) {
   if (k === 3) {
     // Fig. 1's whole path in the street: the base station's beam onto MilliMirror on the facade, its own beam across
     // to the user's window; the surface on its wall seen close in inuseIn, the link back in the rate window
-    L1_inuseBeams(S, s); S.tone = 1;
-    S.labels.push({ p: s.mirror, text: "MilliMirror", key: "mirror", anchor: "right", dx: -12, dy: -40 });
+    L1_inuseBeams(S, s); L1_turnPaths(S, s, inDir, outDir); S.tone = 1;
+    S.labels.push({ p: L1_add(s.mirror, L1_mul(L1_front(s.face), 60)), text: "MilliMirror", key: "mirror", anchor: "right", dx: -12, dy: -40 }); // (its point 60 cm before the wall, on its beam: the 10 cm surface is 3 px in this street view, too small to carry a label; the close window below shows it)
     S.labels.push({ p: L1_mix(s.mirror, s.window, 0.45), text: "its beam, to the window", cls: "second", key: "reflected", dy: 30 });
     S.labels.push(L1_USER(s, `${L1_rateOf(L1_O2I.with)} Mbps`, "second"));
     return;
@@ -6720,6 +6758,7 @@ function L1_inuse(S, ctx) {
   // 5: the surface again, the base station's beam in and its own beam out, nothing else on the wall
   L1_near(S, s, s.mirror, L1_NEAR.surface);
   S.lobes = [L1_coneIn(s.mirror, inDir, 16, "accent"), L1_coneOut(s.mirror, outDir, 16, "second", [20, 2])]; // (short: clear of the text column)
+  L1_turnPaths(S, s, inDir, outDir, 14);
   name("MilliMirror: no power, no wires");
 }
 // the receiver's data rate (§7.3, Table 2): a bar each, without the surface and with it
@@ -6767,7 +6806,7 @@ const L1_relayAt = (s) => L1_add(s.mirror, L1_mul(L1_front(s.face), 8.7));
 function L1_motivation(S, ctx) {
   const s = L1_site(), step = ctx.step;
   S.cam = L1_siteView(s, step === 1 ? L1_SITE_V.room : L1_SITE_V.street);
-  L1_street(S, s);
+  L1_street(S, s, step === 1);
   if (!s || step < 1) return;
   S.towerOn = 1; S.person = 1; S.phone = 1;
   if (step === 1) {
@@ -6948,7 +6987,7 @@ const L1_INC = (at, n) => ({ from: L1_add(at, L1_mul(n, 170)), dir: L1_mul(n, -1
 function L1_terms(S, ctx) {
   const step = ctx.step, s = L1_site();
   if (step <= 1) {
-    S.cam = L1_siteView(s, step === 1 ? L1_SITE_V.room : L1_SITE_V.street); L1_street(S, s);
+    S.cam = L1_siteView(s, step === 1 ? L1_SITE_V.room : L1_SITE_V.street); L1_street(S, s, step === 1);
     if (step === 1 && s) {
       S.towerOn = 1; S.person = 1; S.phone = 1;
       const m = L1_blocked(S, s, 1, true);
@@ -7877,6 +7916,12 @@ const SIM_MODEL = {
   rested(st, how) { if (st.cfg && st.cfg.rested) st.cfg.rested(st, how); },
   control(st, name, value, old) { if (st.cfg && st.cfg.control) st.cfg.control(st, name, value, old); },
 };
+// The simulators' words in their windows (Leonard 2026-12-04, the simulator pages: "Too many details and small words,
+// hard for a not familiar researcher to understand how it works"): every word this file and physics/sims-band.js draw
+// goes through MM_TEXT, which takes none under 16 px (12–15 were most of them) and 16–17 one larger. The windows are
+// 500 wide now, two at a time (physics/sims.content.mjs, sims-band.content.mjs), so the larger words have room.
+const MM_SZ = (z) => (z < 16 ? 16 : z < 18 ? z + 1 : z);
+const MM_TEXT = (g, s, x, y, o = {}) => text(g, s, x, y, { ...o, size: MM_SZ(o.size ?? 20) });
 
 {
 // ---------------------------------------------------------------- the surface, its frame, its searches
@@ -8346,19 +8391,19 @@ function drawMap(g, x, y, w, h, vals, { beam = FAN, nulls = null, ticksX = true,
   g.save(); g.strokeStyle = C["line-strong"]; g.lineWidth = 1; g.strokeRect(x, y, w, h); g.restore();
   if (beam) { const [p0, x0, dp, dx] = beam; g.save(); g.strokeStyle = C.ink; g.lineWidth = 2; g.setLineDash([6, 5]); g.strokeRect(X(p0 - dp / 2), Y(x0 + dx / 2), X(p0 + dp / 2) - X(p0 - dp / 2), Y(x0 - dx / 2) - Y(x0 + dx / 2)); g.restore(); }
   if (nulls) for (const [i, j] of nulls) circle(g, X(G.p0 + i), Y(G.x0 + j), clamp(w / 28, 5, 7), C.interf, 2.5);
-  if (ticksX) for (const [p, al, at] of [[25, "left", x], [45, "center", X(45)], [65, "right", x + w]]) text(g, `${p}°`, at, y + h + fs + 3, { size: fs, col: C["ink-3"], align: al });
-  if (ticksY) for (const v of [-15, 0, 15]) text(g, `${minus(v)}°`, x - 6, Y(v) + 5, { size: fs, col: C["ink-3"], align: "right" });
+  if (ticksX) for (const [p, al, at] of [[25, "left", x], [45, "center", X(45)], [65, "right", x + w]]) MM_TEXT(g, `${p}°`, at, y + h + fs + 3, { size: fs, col: C["ink-3"], align: al });
+  if (ticksY) for (const v of [-15, 0, 15]) MM_TEXT(g, `${minus(v)}°`, x - 6, Y(v) + 5, { size: fs, col: C["ink-3"], align: "right" });
   return { X, Y };
 }
 function heatBar(g, x, y, w, h, fs = 13) {
   const [lo, hi] = heatRange();
   for (let i = 0; i < h; i++) { g.fillStyle = rgbStr(heatRGB(1 - i / (h - 1))); g.fillRect(x, y + i, w, 1.2); }
-  text(g, num(hi, 0), x + w + 4, y + fs - 2, { size: fs, col: C["ink-3"] });
-  text(g, num(lo, 0), x + w + 4, y + h, { size: fs, col: C["ink-3"] });
-  text(g, "dBsm", x + w + 4, y + h / 2 + 5, { size: fs, col: C["ink-3"] });
+  MM_TEXT(g, num(hi, 0), x + w + 4, y + fs - 2, { size: fs, col: C["ink-3"] });
+  MM_TEXT(g, num(lo, 0), x + w + 4, y + h, { size: fs, col: C["ink-3"] });
+  MM_TEXT(g, "dBsm", x + w + 4, y + h / 2 + 5, { size: fs, col: C["ink-3"] });
 }
-const axisName = (g, s, x, y, rot = false) => { g.save(); g.translate(x, y); if (rot) g.rotate(-Math.PI / 2); text(g, s, 0, 0, { size: 13, col: C["ink-3"], align: "center" }); g.restore(); };
-function emptyBox(g, x, y, w, h, words) { g.save(); g.strokeStyle = C["line-strong"]; g.setLineDash([5, 5]); g.strokeRect(x, y, w, h); g.restore(); text(g, words, x + w / 2, y + h / 2 + 5, { size: 13, col: C["ink-3"], align: "center" }); }
+const axisName = (g, s, x, y, rot = false) => { g.save(); g.translate(x, y); if (rot) g.rotate(-Math.PI / 2); MM_TEXT(g, s, 0, 0, { size: 13, col: C["ink-3"], align: "center" }); g.restore(); };
+function emptyBox(g, x, y, w, h, words) { g.save(); g.strokeStyle = C["line-strong"]; g.setLineDash([5, 5]); g.strokeRect(x, y, w, h); g.restore(); MM_TEXT(g, words, x + w / 2, y + h / 2 + 5, { size: 13, col: C["ink-3"], align: "center" }); }
 // how many rows the template's key (draw2d.js, legend) takes from x in a window w wide: the plot leaves room for them
 function keyRows(g, x, w, names) { g.save(); g.font = `500 17px ${MONO}`; let rows = 1, cx = x; for (const s of names) { const ww = 40 + g.measureText(s).width; if (cx + ww > w - 12 && cx > x) { rows++; cx = x; } cx += ww + 14; } g.restore(); return rows; }
 
@@ -8403,9 +8448,9 @@ function drawConv(g, w, h, id, list, focus, near = false) {
   const lab = (v) => (v >= 1 ? "1" : v >= 0.001 ? String(+v.toPrecision(1)) : v.toExponential(0));
   const ticks = LO > -1 ? [1, 0.9, 0.8] : [];
   if (!ticks.length) for (let e = 0; e >= LO; e--) for (const m of e > LO && -LO <= 1 ? [1, 0.5, 0.2] : [1]) { const v = m * 10 ** e; if (v >= 10 ** LO - 1e-12) ticks.push(v); }
-  for (const v of ticks) { const yy = Y(Math.log10(v)), whole = Math.abs(Math.log10(v) - Math.round(Math.log10(v))) < 1e-9; line(g, B[0], yy, B[0] + B[2], yy, C.line, whole ? 1.2 : 0.8); text(g, lab(v), B[0] - 7, yy + 5, { size: 13, col: C["ink-3"], align: "right" }); }
-  for (const k of [1, 10, 100, 1000]) { line(g, X(k), B[1], X(k), B[1] + B[3], C.line, 0.8); text(g, k.toLocaleString("en-US"), X(k), B[1] + B[3] + 16, { size: 13, col: C["ink-3"], align: k === 1 ? "left" : k === 1000 ? "right" : "center" }); }
-  text(g, "steps", B[0] + B[2], B[1] + B[3] + 32, { size: 13, col: C["ink-3"], align: "right" }); // (under the last tick, out of the plot: a search's last ring sits in its corner)
+  for (const v of ticks) { const yy = Y(Math.log10(v)), whole = Math.abs(Math.log10(v) - Math.round(Math.log10(v))) < 1e-9; line(g, B[0], yy, B[0] + B[2], yy, C.line, whole ? 1.2 : 0.8); MM_TEXT(g, lab(v), B[0] - 7, yy + 5, { size: 13, col: C["ink-3"], align: "right" }); }
+  for (const k of [1, 10, 100, 1000]) { line(g, X(k), B[1], X(k), B[1] + B[3], C.line, 0.8); MM_TEXT(g, k.toLocaleString("en-US"), X(k), B[1] + B[3] + 16, { size: 13, col: C["ink-3"], align: k === 1 ? "left" : k === 1000 ? "right" : "center" }); }
+  MM_TEXT(g, "steps", B[0] + B[2], B[1] + B[3] + 32, { size: 13, col: C["ink-3"], align: "right" }); // (under the last tick, out of the plot: a search's last ring sits in its corner)
   axisName(g, "error ÷ first", 12, B[1] + B[3] / 2, true);
   const style = (m) => [C[MCOL[m]], m === focus ? 4.5 : 2.5, m === "pso" ? [8, 6] : null];
   for (const r of list) {
@@ -8417,35 +8462,32 @@ function drawConv(g, w, h, id, list, focus, near = false) {
       const E = r.steps[i].E; if (!(E > 0)) continue; const xx = X(i + 1), yy = Y(Math.log10(E / r.E0)); if (on) g.lineTo(xx, yy); else { g.moveTo(xx, yy); on = true; } }
     g.stroke(); g.restore();
     const E = r.steps[k].E, ended = r.done && k >= r.steps.length - 1; // a search that has stopped: a ring at its end; PSO's at its step limit
-    if (E > 0) { circle(g, X(k + 1), Y(Math.log10(E / r.E0)), ended ? 7 : 5.5, ended ? col : null, ended ? 2.5 : 0, ended ? C.bg : col); if (ended && r.method === "pso" && r.steps.length < MAX_IT) { const yy = Y(Math.log10(E / r.E0)); if (LO > -1) text(g, "step limit", X(k + 1) + 12, yy + 4, { size: 12, col, backed: true }); else text(g, "step limit", X(k + 1), yy + 22, { size: 12, col, align: "center", backed: true }); } } // (beside its ring on the near axis: IFT's line runs under it)
+    if (E > 0) { circle(g, X(k + 1), Y(Math.log10(E / r.E0)), ended ? 7 : 5.5, ended ? col : null, ended ? 2.5 : 0, ended ? C.bg : col); if (ended && r.method === "pso" && r.steps.length < MAX_IT) { const yy = Y(Math.log10(E / r.E0)); if (LO > -1) MM_TEXT(g, "step limit", X(k + 1) + 12, yy + 4, { size: 12, col, backed: true }); else MM_TEXT(g, "step limit", X(k + 1), yy + 22, { size: 12, col, align: "center", backed: true }); } } // (beside its ring on the near axis: IFT's line runs under it)
   }
   legend(g, 16, h - 10, list.map((r) => { const [col, lw, dash] = style(r.method); return [NAME[r.method], col, lw, dash || undefined]; }));
 }
 // Challenge 1's maps: the objective in u-v (Fig. 5(a)) and in ψ–ξ (Fig. 5(b)) beside IFT's and PSO's patterns now (Fig. 5(c), (d))
+// (Leonard 2026-12-04, round 3: "too many details and small words": the u-v plane, the axes' letters and ticks and the
+// colour scale are left out; the three patterns larger, each named over it in large words, its beam strength under it)
 function drawC1Map(g, ctx, w, h) {
-  const V = viewOf("c1"), top = 54, mh = 86, mw = Math.round((mh * G.nP) / G.nX), gap = 10, ux = 12, x0 = ux + mh + 44;
-  drawUv(g, ux, top, mh); // (its words under it: its circle comes near its corners)
-  text(g, "u-v plane", ux + mh / 2, top + mh + 16, { size: 12, col: C.ink, weight: 600, align: "center" });
-  text(g, "u →, v ↑", ux + mh / 2, top + mh + 32, { size: 12, col: C["ink-3"], align: "center" });
-  const cells = [["Objective", { vals: objVals(), st: { mll: objMll() } }], ["IFT", shownOf(V, "ift")], ["PSO", shownOf(V, "pso")]];
+  const V = viewOf("c1"), top = 50, gap = 18, mw = Math.floor((w - 24 - 2 * gap) / 3), mh = Math.min(h - top - 44, Math.round((mw * G.nX) / G.nP)), x0 = 12;
+  const cells = [["the target", { vals: objVals(), st: { mll: objMll() } }], ["IFT", shownOf(V, "ift")], ["PSO", shownOf(V, "pso")]];
   cells.forEach(([name, s], i) => {
     const x = x0 + i * (mw + gap), m = s && (s.map || s);
-    if (m && m.vals && (m.st || name === "Objective")) drawMap(g, x, top, mw, mh, m.vals, { ticksY: i === 0, fs: 12 });
+    if (m && m.vals && (m.st || i === 0)) drawMap(g, x, top, mw, mh, m.vals, { ticksY: false, ticksX: false, fs: 16 });
     else emptyBox(g, x, top, mw, mh, "searching…");
-    text(g, name, x + 4, top + 14, { size: 13, col: C.ink, weight: 600, backed: true });
-    text(g, m && m.st ? `MLL ${dbsm(m.st.mll)}` : "", x + mw / 2, top + mh + 33, { size: 12, col: C["ink-2"], align: "center" });
+    MM_TEXT(g, name, x + 6, top + 20, { size: 18, col: C.ink, weight: 700, backed: true });
+    MM_TEXT(g, m && m.st ? dbsm(m.st.mll) : "", x + mw / 2, top + mh + 26, { size: 20, col: C.ink, weight: 600, align: "center" });
   });
-  text(g, "ξ", x0 - 24, top + 27, { size: 13, col: C["ink-3"], align: "center" }); text(g, "ψ", x0 + 3 * mw + 2 * gap + 4, top + mh + 15, { size: 13, col: C["ink-3"] });
-  heatBar(g, x0 + 3 * mw + 2 * gap + 10, top, 10, mh, 12);
 }
 // one search's pattern now (s1: the chosen; s2: as the switch says), its nulls ringed or not, sized to its window
 function drawOneMap(g, w, h, s, name, rings) {
   const top = 50, mh = Math.min(146, Math.round(((w - 50 - 56) * G.nX) / G.nP)), mw = Math.round((mh * G.nP) / G.nX), x0 = 50, m = s && s.map, fs = mh < 130 ? 12 : 14;
   if (m && m.st) drawMap(g, x0, top, mw, mh, m.vals, { nulls: rings ? m.st.nulls : null, fs });
   else emptyBox(g, x0, top, mw, mh, "searching…");
-  text(g, name, x0 + 5, top + 15, { size: 13, col: C.ink, weight: 600, backed: true });
-  if (m && m.st) text(g, `MLL ${dbsm(m.st.mll)}`, x0 + 5, top + mh - 7, { size: 13, col: C.ink, backed: true });
-  text(g, "ξ", 14, top + mh / 2 - 18, { size: 13, col: C["ink-3"], align: "center" }); text(g, "ψ", x0 + mw + 6, top + mh + fs + 3, { size: 13, col: C["ink-3"] });
+  MM_TEXT(g, name, x0 + 5, top + 15, { size: 13, col: C.ink, weight: 600, backed: true });
+  if (m && m.st) MM_TEXT(g, `MLL ${dbsm(m.st.mll)}`, x0 + 5, top + mh - 7, { size: 13, col: C.ink, backed: true });
+  MM_TEXT(g, "ξ", 14, top + mh / 2 - 18, { size: 13, col: C["ink-3"], align: "center" }); MM_TEXT(g, "ψ", x0 + mw + 6, top + mh + fs + 3, { size: 13, col: C["ink-3"] });
   heatBar(g, x0 + mw + 10, top, 10, mh, fs === 12 ? 12 : 13);
 }
 // levels' shares (Fig. 5(g): the main lobe's points; Fig. 5(h): the side lobes', every visible point of the u-v plane outside
@@ -8456,10 +8498,10 @@ function drawCdf(g, w, h, sets, { side = false, nulls = true, span = 50 } = {}) 
   const rows = keyRows(g, 16, w, sets.map((s) => s.name)), B = [54, 50, w - 54 - 14, h - 50 - 42 - 26 * rows];
   const o = objMll(), x1 = Number.isFinite(o) ? Math.ceil((o + 6) / 10) * 10 : 10, x0 = x1 - span;
   const X = (v) => B[0] + ((v - x0) / (x1 - x0)) * B[2], Y = (p) => B[1] + B[3] - (p / 1.12) * B[3];
-  for (const p of [0, 0.5, 1]) { if (p < 1) line(g, B[0], Y(p), B[0] + B[2], Y(p), C.line, 1); text(g, p === 0.5 ? "0.5" : `${p}`, B[0] - 7, Y(p) + 5, { size: 13, col: C["ink-3"], align: "right" }); } // (no rule at 1: a line's last steps would run along it)
+  for (const p of [0, 0.5, 1]) { if (p < 1) line(g, B[0], Y(p), B[0] + B[2], Y(p), C.line, 1); MM_TEXT(g, p === 0.5 ? "0.5" : `${p}`, B[0] - 7, Y(p) + 5, { size: 13, col: C["ink-3"], align: "right" }); } // (no rule at 1: a line's last steps would run along it)
   const every = B[2] < 220 ? 20 : 10, ticks = []; // (a narrow plot's ticks every 20 dB)
   for (let v = Math.ceil(x0 / every) * every; v < x1; v += every) ticks.push(v);
-  ticks.forEach((v, i) => text(g, i === ticks.length - 1 ? `${minus(v)} dBsm` : minus(v), X(v), B[1] + B[3] + 16, { size: 13, col: C["ink-3"], align: v === x0 ? "left" : "center" })); // (the first at the corner, clear of the shares' 0; the unit on the last)
+  ticks.forEach((v, i) => MM_TEXT(g, i === ticks.length - 1 ? `${minus(v)} dBsm` : minus(v), X(v), B[1] + B[3] + 16, { size: 13, col: C["ink-3"], align: v === x0 ? "left" : "center" })); // (the first at the corner, clear of the shares' 0; the unit on the last)
   axisName(g, "share", 13, B[1] + B[3] / 2, true);
   const main = sets.find((s) => s.st && s.main), xn = !side && nulls && main ? X(main.st.mll - NULL_DB) : null;
   if (xn != null) { // what counts as a null: NULL_DB under the lobe's mean, its points to the left
@@ -8473,8 +8515,8 @@ function drawCdf(g, w, h, sets, { side = false, nulls = true, span = 50 } = {}) 
     for (let i = i0; i < n; i++) { g.lineTo(X(v[i]), Y(i / n)); g.lineTo(X(v[i]), Y((i + 1) / n)); }
     g.stroke(); g.restore();
   }
-  if (xn != null) text(g, B[2] > 300 ? `nulls: ${NULL_DB} dB under` : "nulls", B[0] + 5, B[1] + 13, { size: 13, col: C.interf }); // (in the shaded region's top left: a weak search's levels reach the top further right)
-  if (!side && Number.isFinite(o)) text(g, "objective", X(o), B[1] - 7, { size: 12, col: C["ink-2"], align: "center" }); // (over the plot at its line)
+  if (xn != null) MM_TEXT(g, B[2] > 300 ? `nulls: ${NULL_DB} dB under` : "nulls", B[0] + 5, B[1] + 13, { size: 13, col: C.interf }); // (in the shaded region's top left: a weak search's levels reach the top further right)
+  if (!side && Number.isFinite(o)) MM_TEXT(g, "objective", X(o), B[1] - 7, { size: 12, col: C["ink-2"], align: "center" }); // (over the plot at its line)
   legend(g, 16, h - 10, sets.map((s) => [s.name, s.col, s.w || 3, s.dash || undefined]));
 }
 
@@ -8503,9 +8545,10 @@ function fanSee() {
 // seeFov sets every design of the sweep against its angle; the sweep's designs are all made by then, one every
 // third frame from the page's start (each some 40 ms)
 const FOV_AT = 70, FOV_CLICK = 5;
-const SEE_LABELS = (beam) => [labSurface("MilliMirror, 8 × 8 cm", "", -45), L_INC(11, 2.5), L_SPEC(0.8 + 5 * 2.6 + 0.7), beam,
-  { p: P(ZOOM_LAB), text: "zoom: the stacks", cls: "dim", anchor: "left", dx: 18 },
-  ...["x", "y", "z"].map((t, i) => ({ p: P(mul(AXES[i], 2.6).map((x, j) => x + AX0[j])), text: t, cls: "dim", key: "axis-" + t, dx: i === 2 ? 12 : 0, dy: i === 0 ? -14 : i === 1 ? 16 : 10 }))]; // (laid out by projection: work/scripts-sims/fancheck.mjs)
+// (Leonard 2026-12-04, "too many details and small words": the x, y, z axes and their letters left out; the zoom's
+// name only on the click its window shows, 2)
+const SEE_LABELS = (beam, step) => [labSurface("MilliMirror, 8 × 8 cm", "", -45), L_INC(11, 2.5), L_SPEC(0.8 + 5 * 2.6 + 0.7), beam,
+  ...(step === 2 ? [{ p: P(ZOOM_LAB), text: "zoom: the stacks", cls: "dim", anchor: "left", dx: 18 }] : [])];
 function seeUpdate(S, ctx) {
   const st = SIMS.see; simFrame(st, ctx.dt);
   if (ctx.step !== SEE.step) { SEE.step = ctx.step; SEE.t0 = st.tau; } // (the page's own clock as the click began: it stands still while a check holds the page)
@@ -8513,8 +8556,8 @@ function seeUpdate(S, ctx) {
     SEE.t1 = null; SEE.hold = null;
     const p = fanSee(); SEE.p = p; SEE.a = FAN[0]; SEE.angle = FAN[0];
     if (++SEE.tick % 3 === 0) { const a = SWEEP.find((x) => !PEN.has(x)); if (a != null) pencil(a); } // (the sweep's designs, made ahead)
-    sceneOf(S, { thick: p.d && p.d.thick ? p.d.thick : flatThick, paint: null, inc: true, incFrom: 11, incX: 2.5, refl: FAN[0], reflLen: 18, spec: true, specLen: 18, arc: FAN[0], lobe: null, axes: true }, CAM_SEE);
-    S.labels.push(...SEE_LABELS({ p: P(mul(beamDir(FAN[0]), 17.4)), text: `fan beam · ${FAN[0]}°, ${FAN[2]}° × ${FAN[3]}°`, cls: "second", key: "beam", anchor: "right", dx: -16 }),
+    sceneOf(S, { thick: p.d && p.d.thick ? p.d.thick : flatThick, paint: null, inc: true, incFrom: 11, incX: 2.5, refl: FAN[0], reflLen: 18, spec: true, specLen: 18, arc: FAN[0], lobe: null, axes: false }, CAM_SEE);
+    S.labels.push(...SEE_LABELS({ p: P(mul(beamDir(FAN[0]), 17.4)), text: `fan beam · ${FAN[0]}°, ${FAN[2]}° × ${FAN[3]}°`, cls: "second", key: "beam", anchor: "right", dx: -16 }, ctx.step),
       { p: P(mul(beamDir(FAN[0] / 2), 13.5)), text: "ψ", cls: "", key: "psi" });
     S.links = [];
     return;
@@ -8531,9 +8574,9 @@ function seeUpdate(S, ctx) {
   if (p.peak != null && p.mll != null) SEE.trail.set(p.a, [p.peak, p.mll]); // (each design's peak, where its beam is)
   if (!PEN.has(sw.next)) pencil(sw.next); // the next angle's design, ready before the beam turns to it
   else if (++SEE.tick % 3 === 0) { const a = SWEEP.find((x) => !PEN.has(x)); if (a != null) pencil(a); } // (the rest, for seeFov)
-  sceneOf(S, { thick: p.d && p.d.thick ? p.d.thick : flatThick, paint: null, inc: true, incFrom: 11, incX: 2.5, refl: sw.angle, reflLen: 18, spec: true, specLen: 18, arc: sw.angle, lobe: null, axes: true }, CAM_SEE);
+  sceneOf(S, { thick: p.d && p.d.thick ? p.d.thick : flatThick, paint: null, inc: true, incFrom: 11, incX: 2.5, refl: sw.angle, reflLen: 18, spec: true, specLen: 18, arc: sw.angle, lobe: null, axes: false }, CAM_SEE);
   const tip = P(mul(beamDir(sw.angle), 17.4)), rPsi = sw.angle < 25 ? 17 : 13.5, low = sw.angle < 65; // (the tip inside the beam's arrowhead; ψ's name inside the angle, past its arc, where the angle is wide enough; the beam's name left of its tip, under it past 65° where the left is the text column's: clear of the beam and its arc at every angle, work/scripts-sims/beamlab.mjs)
-  S.labels.push(...SEE_LABELS({ p: tip, text: "reflected beam · ξ = 0°", cls: "second", key: "beam", ...(low ? { anchor: "right", dx: -16 } : { dy: 30 }) }),
+  S.labels.push(...SEE_LABELS({ p: tip, text: "reflected beam · ξ = 0°", cls: "second", key: "beam", ...(low ? { anchor: "right", dx: -16 } : { dy: 30 }) }, ctx.step),
     { p: P(mul(beamDir(sw.angle / 2), rPsi)), text: "ψ", cls: "", key: "psi" });
   S.links = [];
 }
@@ -8556,19 +8599,19 @@ function drawSeeThick(g, ctx, w, h) {
   g.save(); g.imageSmoothingEnabled = false; g.drawImage(cv, x, y, s, s); g.restore();
   g.save(); g.strokeStyle = C["line-strong"]; g.strokeRect(x, y, s, s); g.restore();
   for (let i = 0; i < s; i++) { g.fillStyle = rgbStr(thickRGB(1 - i / (s - 1))); g.fillRect(x + s + 12, y + i, 10, 1.2); }
-  text(g, `${num(hi * 1000, 2)} mm`, x + s + 28, y + 11, { size: 12, col: C["ink-3"] });
-  text(g, `${num(lo * 1000, 1)} mm`, x + s + 28, y + s, { size: 12, col: C["ink-3"] });
-  text(g, "thick", x + s + 28, y + 30, { size: 12, col: C["ink-3"] }); text(g, "thin", x + s + 28, y + s - 18, { size: 12, col: C["ink-3"] });
-  text(g, p.fan ? `← toward the beam · fan at ${FAN[0]}°` : `← toward the beam · ψ0 = ${SEE.a}°`, x, y + s + 19, { size: 13, col: C["ink-2"] });
+  MM_TEXT(g, `${num(hi * 1000, 2)} mm`, x + s + 28, y + 11, { size: 12, col: C["ink-3"] });
+  MM_TEXT(g, `${num(lo * 1000, 1)} mm`, x + s + 28, y + s, { size: 12, col: C["ink-3"] });
+  MM_TEXT(g, "thick", x + s + 28, y + 30, { size: 12, col: C["ink-3"] }); MM_TEXT(g, "thin", x + s + 28, y + s - 18, { size: 12, col: C["ink-3"] });
+  MM_TEXT(g, p.fan ? `← toward the beam · fan at ${FAN[0]}°` : `← toward the beam · ψ0 = ${SEE.a}°`, x, y + s + 19, { size: 13, col: C["ink-2"] });
 }
 // the reflection against ψ at ξ = 0: the surface's (second) and a metal plate's of the same size (ink-3, dashed)
 function drawSeeCut(g, ctx, w, h) {
   const p = SEE.p; if (!p || !p.cut) return waiting(g, w, h, "designing…");
   const B = [62, 50, w - 62 - 16, h - 50 - 70], lo = -40, hi = 20, plate = plateCut();
   const X = (psi) => B[0] + ((psi + 90) / 180) * B[2], Y = (v) => B[1] + B[3] - ((v - lo) / (hi - lo)) * B[3];
-  for (let v = lo; v <= hi; v += 20) { line(g, B[0], Y(v), B[0] + B[2], Y(v), C.line, 1); text(g, minus(v), B[0] - 7, Y(v) + 5, { size: 13, col: C["ink-3"], align: "right" }); }
-  for (const a of [-90, -45, 0, 45, 90]) text(g, `${minus(a)}°`, X(a), B[1] + B[3] + 17, { size: 13, col: C["ink-3"], align: a === -90 ? "left" : a === 90 ? "right" : "center" });
-  text(g, "ψ", B[0] + B[2] / 2 + 24, B[1] + B[3] + 17, { size: 13, col: C["ink-3"] });
+  for (let v = lo; v <= hi; v += 20) { line(g, B[0], Y(v), B[0] + B[2], Y(v), C.line, 1); MM_TEXT(g, minus(v), B[0] - 7, Y(v) + 5, { size: 13, col: C["ink-3"], align: "right" }); }
+  for (const a of [-90, -45, 0, 45, 90]) MM_TEXT(g, `${minus(a)}°`, X(a), B[1] + B[3] + 17, { size: 13, col: C["ink-3"], align: a === -90 ? "left" : a === 90 ? "right" : "center" });
+  MM_TEXT(g, "ψ", B[0] + B[2] / 2 + 24, B[1] + B[3] + 17, { size: 13, col: C["ink-3"] });
   axisName(g, "dBsm", 16, B[1] + B[3] / 2, true);
   line(g, X(0), B[1], X(0), B[1] + B[3], C["ink-2"], 1.5, [6, 6]);
   const curve = (vals, col, lw, dash) => { g.save(); g.beginPath(); g.rect(B[0], B[1], B[2], B[3]); g.clip(); g.strokeStyle = col; g.lineWidth = lw; g.lineJoin = "round"; if (dash) g.setLineDash(dash); g.beginPath(); vals.forEach((v, i) => (i ? g.lineTo(X(-90 + i), Y(v)) : g.moveTo(X(-90), Y(v)))); g.stroke(); g.restore(); };
@@ -8576,9 +8619,9 @@ function drawSeeCut(g, ctx, w, h) {
   curve(p.cut, C.second, 3);
   for (const [a, [ps, v]] of SEE.trail) if (a !== p.a) circle(g, X(ps), Y(v), 4.5, null, 0, rgba(C3D.second, 0.55)); // the peaks so far
   line(g, X(p.a), B[1], X(p.a), B[1] + B[3], C.second, 1.5, [4, 5]);
-  if (p.mll != null && p.peak != null) { circle(g, X(p.peak), Y(p.mll), 6.5, null, 0, C.second); text(g, dbsm(p.mll), clamp(X(p.peak), B[0] + 30, B[0] + B[2] - 30), B[1] - 7, { size: 13, col: C.second, align: "center" }); } // (the readout's own number, over the plot above its design line: no curve or past peak there)
+  if (p.mll != null && p.peak != null) { circle(g, X(p.peak), Y(p.mll), 6.5, null, 0, C.second); MM_TEXT(g, dbsm(p.mll), clamp(X(p.peak), B[0] + 30, B[0] + B[2] - 30), B[1] - 7, { size: 13, col: C.second, align: "center" }); } // (the readout's own number, over the plot above its design line: no curve or past peak there)
   if (p.plate != null) { const yy = Y(clamp(p.plate, lo, hi)); circle(g, X(p.a), yy, 5.5, C["ink-3"], 2.5, C.bg); }
-  text(g, "specular", X(0) - 6, B[1] + 13, { size: 12, col: C["ink-2"], align: "right" }); // (left of its line: the beams' peaks are to its right)
+  MM_TEXT(g, "specular", X(0) - 6, B[1] + 13, { size: 12, col: C["ink-2"], align: "right" }); // (left of its line: the beams' peaks are to its right)
   legend(g, 16, h - 10, [["MilliMirror", C.second, 3], ["metal plate", C["ink-3"], 2.5, [7, 6]], ["peaks", rgba(C3D.second, 0.55), 6]]);
 }
 // Fig. 6(c)'s two lines as drops from their 10° beam: the model's designs (CHAIN.lobes' main lobe) and the paper's points
@@ -8659,14 +8702,14 @@ function drawS1Time(g, ctx, w, h) {
   const model = [recOf("ift"), recOf("pso"), recOf("auto2d"), c1Time.dec].map((r) => { if (r.method === "dec1d") return { ms: r.ms, done: true }; const k = headOf(r, tau); return { ms: k >= 0 ? r.steps[k].ms : NaN, done: r.done && k >= r.steps.length - 1 }; });
   const B = [52, 50, w - 52 - 12, h - 50 - 78], LO = -2, HI = 4, Y = (s) => B[1] + B[3] - ((clamp(Math.log10(Math.max(s, 1e-9)), LO, HI) - LO) / (HI - LO)) * B[3];
   const T = { "-2": "0.01", "-1": "0.1", 0: "1", 1: "10", 2: "100", 3: "1000" };
-  for (let e = LO; e <= HI; e++) { line(g, B[0], Y(10 ** e), B[0] + B[2], Y(10 ** e), C.line, 1); if (e !== HI) text(g, T[e], B[0] - 6, Y(10 ** e) + 4, { size: 11, col: C["ink-3"], align: "right" }); }
+  for (let e = LO; e <= HI; e++) { line(g, B[0], Y(10 ** e), B[0] + B[2], Y(10 ** e), C.line, 1); if (e !== HI) MM_TEXT(g, T[e], B[0] - 6, Y(10 ** e) + 4, { size: 11, col: C["ink-3"], align: "right" }); }
   axisName(g, "seconds", 11, B[1] + B[3] / 2, true);
   const slot = B[2] / 4, names = ["IFT", "PSO", "Autocorr.", "Decomp."], keys = ["ift", "pso", "auto2d", "dec1d"];
   for (let i = 0; i < 4; i++) {
     const cx = B[0] + slot * (i + 0.5), pv = d && d.y ? d.y[i] : NaN, mv = model[i].ms / 1000, bw = Math.min(14, slot * 0.3);
     if (Number.isFinite(pv)) { g.fillStyle = C.measured; g.fillRect(cx - bw - 1, Y(pv), bw, B[1] + B[3] - Y(pv)); }
     if (Number.isFinite(mv) && mv > 0) { g.save(); g.strokeStyle = C[MCOL[keys[i]]]; g.lineWidth = 2.5; if (!model[i].done) g.setLineDash([4, 4]); g.strokeRect(cx + 1, Y(mv), bw, B[1] + B[3] - Y(mv)); g.restore(); }
-    text(g, names[i], cx, B[1] + B[3] + (i % 2 ? 30 : 15), { size: 12, col: keys[i] === chosen() ? C.ink : C["ink-3"], align: "center", weight: keys[i] === chosen() ? 700 : 500 }); // (two rows: the names wider than their slots)
+    MM_TEXT(g, names[i], cx, B[1] + B[3] + (i % 2 ? 30 : 15), { size: 12, col: keys[i] === chosen() ? C.ink : C["ink-3"], align: "center", weight: keys[i] === chosen() ? 700 : 500 }); // (two rows: the names wider than their slots)
   }
   legend(g, 16, h - 10, [["paper", C.measured, 8], ["model", C["ink-2"], 2.5]]);
 }
@@ -8696,16 +8739,16 @@ function drawC2Map(g, ctx, w, h) {
   const s = shownOf(viewOf("c2"), "auto2d"), m = s && s.map, st = m && m.st, now = ctx.step <= 1 ? "target" : "result";
   const oh = 100, ow = Math.round((oh * G.nP) / G.nX), ox = 46, oy = 62, rh = 138, rw = Math.round((rh * G.nP) / G.nX), rx = ox + ow + 28, ry = 50;
   drawMap(g, ox, oy, ow, oh, objVals(), { fs: 13 });
-  text(g, "target", ox + 5, oy + 15, { size: 14, col: now === "target" ? C.accent : C.ink, weight: 700, backed: true });
+  MM_TEXT(g, "target", ox + 5, oy + 15, { size: 14, col: now === "target" ? C.accent : C.ink, weight: 700, backed: true });
   if (st) drawMap(g, rx, ry, rw, rh, m.vals, { nulls: st.nulls, ticksY: false, fs: 13 }); else emptyBox(g, rx, ry, rw, rh, "searching…");
-  text(g, "2-D search", rx + 5, ry + 15, { size: 14, col: now === "result" ? C.accent : C.ink, weight: 700, backed: true });
-  if (st) text(g, `MLL ${dbsm(st.mll)}`, rx + 5, ry + rh - 7, { size: 13, col: C.ink, backed: true });
-  text(g, "ξ", 14, oy + oh / 2 - 16, { size: 13, col: C["ink-3"], align: "center" }); text(g, "ψ", rx + rw + 6, ry + rh + 16, { size: 13, col: C["ink-3"] });
+  MM_TEXT(g, "2-D search", rx + 5, ry + 15, { size: 14, col: now === "result" ? C.accent : C.ink, weight: 700, backed: true });
+  if (st) MM_TEXT(g, `MLL ${dbsm(st.mll)}`, rx + 5, ry + rh - 7, { size: 13, col: C.ink, backed: true });
+  MM_TEXT(g, "ξ", 14, oy + oh / 2 - 16, { size: 13, col: C["ink-3"], align: "center" }); MM_TEXT(g, "ψ", rx + rw + 6, ry + rh + 16, { size: 13, col: C["ink-3"] });
   heatBar(g, rx + rw + 10, ry, 10, rh, 12);
   const nx = rx + rw + 60; // the rings' key and the count now
-  circle(g, nx + 6, ry + 10, 6, C.interf, 2.5); text(g, "a null:", nx + 18, ry + 15, { size: 13, col: C["ink-2"] });
-  text(g, `${NULL_DB} dB under`, nx, ry + 36, { size: 12, col: C["ink-3"] }); text(g, "the mean", nx, ry + 52, { size: 12, col: C["ink-3"] });
-  if (st) text(g, `${st.nulls.length} null${st.nulls.length === 1 ? "" : "s"}`, nx, ry + 90, { size: 18, col: st.nulls.length ? C.interf : C.ink, weight: 700 });
+  circle(g, nx + 6, ry + 10, 6, C.interf, 2.5); MM_TEXT(g, "a null:", nx + 18, ry + 15, { size: 13, col: C["ink-2"] });
+  MM_TEXT(g, `${NULL_DB} dB under`, nx, ry + 36, { size: 12, col: C["ink-3"] }); MM_TEXT(g, "the mean", nx, ry + 52, { size: 12, col: C["ink-3"] });
+  if (st) MM_TEXT(g, `${st.nulls.length} null${st.nulls.length === 1 ? "" : "s"}`, nx, ry + 90, { size: 18, col: st.nulls.length ? C.interf : C.ink, weight: 700 });
 }
 // the shares of the main lobe's levels of every search (Fig. 5(g)), the page's own in front
 function cdfSets(V, front, others) {
@@ -8754,12 +8797,12 @@ function drawStrips(g, ctx, w, h) {
   const j = Math.floor((SIMS.s2.tau || 0) / 2), kk = (9 + 23 * j) % NN, ll = (13 + 37 * j) % NN, cx = x + (NN - 1 - ll + 0.5) * c, cy = y + (NN - 1 - kk + 0.5) * c; // a cuboid picked out, another every 2 s
   line(g, cx, y - t - 9, cx, cy, C.ink, 1.5, [3, 3]); line(g, x - t - 9, cy, cx, cy, C.ink, 1.5, [3, 3]);
   circle(g, cx, cy, 5, C.ink, 2); circle(g, cx, y - t / 2 - 7, 4, C.ink, 2); circle(g, x - t / 2 - 7, cy, 4, C.ink, 2);
-  text(g, "φ(l),", x + s + 10, y - 9, { size: 13, col: C["ink-2"] }); text(g, "along y", x + s + 10, y + 8, { size: 13, col: C["ink-2"] });
-  text(g, "φ(k),", x - t - 14, y + s / 2 - 4, { size: 13, col: C["ink-2"], align: "right" }); text(g, "along x", x - t - 14, y + s / 2 + 13, { size: 13, col: C["ink-2"], align: "right" });
-  text(g, "the cuboid ringed: φ(k) + φ(l)", x + s / 2, y + s + 20, { size: 13, col: C.ink, align: "center" });
+  MM_TEXT(g, "φ(l),", x + s + 10, y - 9, { size: 13, col: C["ink-2"] }); MM_TEXT(g, "along y", x + s + 10, y + 8, { size: 13, col: C["ink-2"] });
+  MM_TEXT(g, "φ(k),", x - t - 14, y + s / 2 - 4, { size: 13, col: C["ink-2"], align: "right" }); MM_TEXT(g, "along x", x - t - 14, y + s / 2 + 13, { size: 13, col: C["ink-2"], align: "right" });
+  MM_TEXT(g, "the cuboid ringed: φ(k) + φ(l)", x + s / 2, y + s + 20, { size: 13, col: C.ink, align: "center" });
   const kx = x + s + 12, ky = y + 52, kw = w - kx - 12; // the phase key
   for (let i = 0; i < kw; i++) { g.fillStyle = rgbStr(phaseRGB((i / kw) * TAU)); g.fillRect(kx + i, ky, 1.2, 10); }
-  text(g, "phase", kx, ky - 6, { size: 12, col: C["ink-3"] }); text(g, "0°", kx, ky + 24, { size: 12, col: C["ink-3"] }); text(g, "360°", kx + kw, ky + 24, { size: 12, col: C["ink-3"], align: "right" });
+  MM_TEXT(g, "phase", kx, ky - 6, { size: 12, col: C["ink-3"] }); MM_TEXT(g, "0°", kx, ky + 24, { size: 12, col: C["ink-3"] }); MM_TEXT(g, "360°", kx + kw, ky + 24, { size: 12, col: C["ink-3"], align: "right" });
 }
 const s2Page = {
   update: guard("s2", (S, ctx) => {
@@ -9177,8 +9220,8 @@ function BAND_drawCut(id) {
     const B = c3 ? [92, 54, w - 92 - 18, h - 54 - 86] : [86, 50, w - 86 - 16, h - 50 - 104], lo = -40, hi = 20;
     const X = (p) => B[0] + (p / 90) * B[2], Y = (v) => B[1] + B[3] - ((clamp(v, lo, hi) - lo) / (hi - lo)) * B[3];
     yGrid(g, B, lo, hi, (v) => String(v));
-    g.save(); g.translate(40, B[1] + B[3] / 2); g.rotate(-Math.PI / 2); text(g, "RCS, dBsm", 0, 0, { size: 18, col: C["ink-3"], align: "center" }); g.restore();
-    for (const p of c3 ? [0, 15, 30, 45, 60, 75, 90] : [0, 30, 45, 60, 90]) text(g, `${p}°`, X(p), B[1] + B[3] + (c3 ? 22 : 24), { size: 16, col: C["ink-3"], align: "center" });
+    g.save(); g.translate(40, B[1] + B[3] / 2); g.rotate(-Math.PI / 2); MM_TEXT(g, "RCS, dBsm", 0, 0, { size: 18, col: C["ink-3"], align: "center" }); g.restore();
+    for (const p of c3 ? [0, 15, 30, 45, 60, 75, 90] : [0, 30, 45, 60, 90]) MM_TEXT(g, `${p}°`, X(p), B[1] + B[3] + (c3 ? 22 : 24), { size: 16, col: C["ink-3"], align: "center" });
     line(g, X(45), B[1], X(45), B[1] + B[3], C["ink-3"], 1.5, [6, 6]);
     const cut = (f, col, lw, dash) => {
       const c = BAND_cutAt(d, f); if (!c) return;
@@ -9194,15 +9237,15 @@ function BAND_drawCut(id) {
         // (the ring at 45° in the plot; what it is said under the angles, where no curve runs)
         circle(g, X(45), Y(v), 7, C.measured, 3, C.bg);
         circle(g, B[0] + 6, B[1] + B[3] + 41, 5, C.measured, 2.5, C.bg);
-        text(g, `paper: as low as ${BAND_num(v, 0)} dBsm at 45°, at 57 and 71 GHz`, B[0] + 16, B[1] + B[3] + 46, { size: 13, col: C.measured });
+        MM_TEXT(g, `paper: as low as ${BAND_num(v, 0)} dBsm at 45°, at 57 and 71 GHz`, B[0] + 16, B[1] + B[3] + 46, { size: 13, col: C.measured });
       }
       else {
         // (its name in the plot's empty top left, over the low side lobes, a thin line to the level it names)
         const lx = X(1), ly = Y(17);
         line(g, X(35), Y(v), X(55), Y(v), C.measured, 3, [6, 4]);
         line(g, lx + 90, ly + 4, X(35) - 2, Y(v) - 2, C.measured, 1.5);
-        text(g, `paper: ${BAND_num(v, 0)} dBsm`, lx, ly, { size: 12, col: C.measured, backed: true });
-        text(g, "57–71 GHz", lx, ly + 13, { size: 12, col: C.measured, backed: true });
+        MM_TEXT(g, `paper: ${BAND_num(v, 0)} dBsm`, lx, ly, { size: 12, col: C.measured, backed: true });
+        MM_TEXT(g, "57–71 GHz", lx, ly + 13, { size: 12, col: C.measured, backed: true });
       }
     }
     legend(g, c3 ? 16 : 22, h - 12, [["64 GHz", C["ink-2"], 2], ["57", C["ink-3"], 2, [2, 5]], ["71", C["ink-3"], 2, [12, 5, 2, 5]], ["now", C.second, 4]]);
@@ -9228,31 +9271,30 @@ function BAND_drawSquint(g, ctx, w, h) {
   const arc = (a0, a1, r, col) => { g.save(); g.strokeStyle = col; g.lineWidth = 2; g.beginPath(); g.arc(A[0], A[1], r, Math.min(a0, a1), Math.max(a0, a1)); g.stroke(); g.restore(); };
   arc(ang([26, 70]), ang(Bp), 26, C.accent);
   arc(ang([150, 64]), ang(Bp), 40, C.second);
-  text(g, `γi ${G.gi.toFixed(0)}°`, A[0] - 8, A[1] - 30, { size: 15, col: C.accent, align: "right", backed: true });
-  text(g, `γr ${G.gr.toFixed(0)}°`, A[0] + 48, A[1] - 16, { size: 15, col: C.second, backed: true });
-  text(g, `d ${(G.diag * 100).toFixed(1)} cm`, 160, 196, { size: 15, col: C.ink, backed: true });
-  text(g, "incident", 20, 62, { size: 14, col: C.accent });
-  text(g, "reflected", 156, 62, { size: 14, col: C.second });
+  MM_TEXT(g, `γi ${G.gi.toFixed(0)}°`, A[0] - 8, A[1] - 30, { size: 15, col: C.accent, align: "right", backed: true });
+  MM_TEXT(g, `γr ${G.gr.toFixed(0)}°`, A[0] + 48, A[1] - 16, { size: 15, col: C.second, backed: true });
+  MM_TEXT(g, `d ${(G.diag * 100).toFixed(1)} cm`, 160, 196, { size: 15, col: C.ink, backed: true });
+  MM_TEXT(g, "incident", 20, 62, { size: 14, col: C.accent });
+  MM_TEXT(g, "reflected", 156, 62, { size: 14, col: C.second });
   // --- the limit's bars (cm, 0 to 30)
   const x0 = 300, x1 = w - 52, span = 30, Xc = (v) => x0 + (Math.min(v, span) / span) * (x1 - x0);
-  text(g, "largest d for a band", x0, 66, { size: 15, col: C["ink-2"] });
+  MM_TEXT(g, "largest d for a band", x0, 66, { size: 15, col: C["ink-2"] });
   // (the band the frequency now asks for: 64 GHz ± its distance from it, and never less than one channel, which is
   // what the readout reads too; said so while the frequency is within one channel of 64 GHz)
   const B = BAND_bandNow(f), inOne = 2 * Math.abs(f - K.fC) <= K.chanBw, rows = [
-    [`one channel, ${(K.chanBw / 1e9).toFixed(2)} GHz`, BAND_limit(K.chanBw)],
     [inOne ? "now: within one channel" : `64 GHz ± ${(Math.abs(f - K.fC) / 1e9).toFixed(1)} GHz, now`, BAND_limit(B)],
     [`57–71 GHz, ${((K.fHi - K.fLo) / 1e9).toFixed(0)} GHz`, BAND_limit(K.fHi - K.fLo)],
   ];
   // the surface's own diagonal: a dashed mark across each bar only (no line through the words), named under the bars
   const xs = Xc(G.diag * 100);
   rows.forEach(([name, lim], i) => {
-    const y = 96 + i * 38, cm = lim != null ? lim * 100 : null, bad = cm != null && cm < G.diag * 100;
+    const y = 104 + i * 50, cm = lim != null ? lim * 100 : null, bad = cm != null && cm < G.diag * 100;
     if (cm != null) { g.save(); g.fillStyle = bad ? rgba(C3D.interf, 0.85) : rgba(C3D["ink-3"], 0.55); g.fillRect(x0, y + 2, Math.max(2, Xc(cm) - x0), 12); g.restore(); }
     line(g, xs, y, xs, y + 18, C.ink, 2, [4, 3]);
-    text(g, name, x0, y - 4, { size: 14, col: C["ink-3"], backed: true });
-    if (cm != null) text(g, cm > span ? `${cm.toFixed(1)} cm ›` : `${cm.toFixed(1)} cm`, Math.min(Math.max(Xc(cm), xs) + 8, x1 - 2), y + 13, { size: 14, col: bad ? C.interf : C["ink-2"], backed: true });
+    MM_TEXT(g, name, x0, y - 4, { size: 14, col: C["ink-3"], backed: true });
+    if (cm != null) MM_TEXT(g, cm > span ? `${cm.toFixed(1)} cm ›` : `${cm.toFixed(1)} cm`, Math.min(Math.max(Xc(cm), xs) + 8, x1 - 2), y + 13, { size: 14, col: bad ? C.interf : C["ink-2"], backed: true });
   });
-  text(g, `this surface, d ${(G.diag * 100).toFixed(1)} cm`, xs, h - 14, { size: 14, col: C.ink, align: "center" });
+  MM_TEXT(g, `this surface, d ${(G.diag * 100).toFixed(1)} cm`, xs, h - 14, { size: 14, col: C.ink, align: "center" });
 }
 
 // ================================================================ s3 · the wideband model, the solution (§4.2)
@@ -9299,26 +9341,24 @@ function BAND_drawUv(g, ctx, w, h) {
   const Bx = 44, By = 46, Bw = 150, Bh = h - By - 40, U = [-1, 1], V = [10, 14];
   const xu = (u) => Bx + ((u - U[0]) / (U[1] - U[0])) * Bw, yv = (v) => By + Bh - ((v - V[0]) / (V[1] - V[0])) * Bh;
   g.save(); g.strokeStyle = C.line; g.lineWidth = 1; g.strokeRect(Bx, By, Bw, Bh); g.restore();
-  for (const v of [10, 12, 14]) { line(g, Bx, yv(v), Bx + Bw, yv(v), C.line, 1); text(g, String(v), Bx - 8, yv(v) + 5, { size: 14, col: C["ink-3"], align: "right" }); }
-  for (const u of [-1, 0, 1]) text(g, String(u), xu(u), By + Bh + 17, { size: 14, col: C["ink-3"], align: "center" });
-  text(g, "û", Bx + Bw / 2, h - 4, { size: 16, col: C["ink-2"], align: "center" });
-  text(g, "v̂", 8, By + 36, { size: 16, col: C["ink-2"] });
+  for (const v of [10, 12, 14]) { line(g, Bx, yv(v), Bx + Bw, yv(v), C.line, 1); MM_TEXT(g, String(v), Bx - 8, yv(v) + 5, { size: 14, col: C["ink-3"], align: "right" }); }
+  for (const u of [-1, 0, 1]) MM_TEXT(g, String(u), xu(u), By + Bh + 17, { size: 14, col: C["ink-3"], align: "center" });
+  MM_TEXT(g, "û", Bx + Bw / 2, h - 4, { size: 16, col: C["ink-2"], align: "center" });
+  MM_TEXT(g, "v̂", 8, By + 36, { size: 16, col: C["ink-2"] });
   const rect = (r, fill, stroke, lw = 1.5) => { const a = xu(r[0]), b = xu(r[1]), c = yv(r[3]), d = yv(r[2]); g.save(); if (fill) { g.fillStyle = fill; g.fillRect(a, c, Math.max(2, b - a), Math.max(2, d - c)); } if (stroke) { g.strokeStyle = stroke; g.lineWidth = lw; g.strokeRect(a, c, Math.max(2, b - a), Math.max(2, d - c)); } g.restore(); };
   // the design's main lobe: narrowband, 64 GHz's target; wideband, the union over the band
   const lobe = wide ? [Math.min(reg(K.fLo)[0], reg(K.fHi)[0]), Math.max(reg(K.fLo)[1], reg(K.fHi)[1]), reg(K.fLo)[2], reg(K.fHi)[3]] : reg(K.fC);
   rect([lobe[0] - 0.1, lobe[1] + 0.1, lobe[2], lobe[3]], rgba(C3D.second, 0.3), C.second, 2);
   // each frequency's 45° target (its GHz beside it), and the one now
-  for (const fq of [K.fLo, 61e9, K.fC, 67e9, K.fHi]) { const r = reg(fq); rect([r[0] - 0.08, r[1] + 0.08, r[2], r[3]], null, C["ink-3"], 1); text(g, (fq / 1e9).toFixed(0), xu(r[1] + 0.1) + 6, yv((r[2] + r[3]) / 2) + 5, { size: 13, col: C["ink-3"] }); }
+  for (const fq of [K.fLo, 61e9, K.fC, 67e9, K.fHi]) { const r = reg(fq); rect([r[0] - 0.08, r[1] + 0.08, r[2], r[3]], null, C["ink-3"], 1); MM_TEXT(g, (fq / 1e9).toFixed(0), xu(r[1] + 0.1) + 6, yv((r[2] + r[3]) / 2) + 5, { size: 13, col: C["ink-3"] }); }
   const rn = reg(f), inside = rn[2] >= lobe[2] - 1e-9 && rn[3] <= lobe[3] + 1e-9, col = inside ? C.ink : C.interf;
   rect([rn[0] - 0.12, rn[1] + 0.12, rn[2] - 0.03, rn[3] + 0.03], null, col, 3);
   // what each mark is, in a column at the right
-  const kx = Bx + Bw + 30, key = (y, draw, words) => { draw(kx, y - 10); words.forEach((s, i) => text(g, s.text, kx + 26, y + i * 18, { size: 14, col: s.col })); };
+  const kx = Bx + Bw + 30, key = (y, draw, words) => { draw(kx, y - 10); words.forEach((s, i) => MM_TEXT(g, s.text, kx + 26, y + i * 18, { size: 14, col: s.col })); };
   key(60, (x, y) => { g.save(); g.fillStyle = rgba(C3D.second, 0.3); g.fillRect(x, y, 16, 12); g.strokeStyle = C.second; g.lineWidth = 2; g.strokeRect(x, y, 16, 12); g.restore(); }, [{ text: "design's lobe:", col: C.second }, { text: wide ? "the band's union" : "64 GHz only", col: C.second }]);
   key(110, (x, y) => { g.save(); g.strokeStyle = C["ink-3"]; g.lineWidth = 1; g.strokeRect(x, y, 16, 12); g.restore(); }, [{ text: "45° at each GHz", col: C["ink-3"] }]);
   key(146, (x, y) => { g.save(); g.strokeStyle = col; g.lineWidth = 3; g.strokeRect(x, y, 16, 12); g.restore(); }, [{ text: `now: ${BAND_GHz(f)}`, col }, { text: inside ? "inside the lobe" : "missed", col }]);
-  // what û and v̂ are (Eq. 12): the incoming and outgoing directions added, times the surface's size in wavelengths
-  text(g, "û, v̂: directions", kx, 198, { size: 12, col: C["ink-3"] });
-  text(g, "added, × size in λ", kx, 213, { size: 12, col: C["ink-3"] });
+  // (round 3: the note on what û and v̂ are, two lines of 12 px words, left out: the window's help says it)
 }
 
 // A block's own phase over the band (Fig. 8), drawn by hand: no kind of the template plots a function of thickness
@@ -9337,8 +9377,8 @@ function BAND_drawPhaseErr(g, ctx, w, h) {
   yGrid(g, B, lo, hi, (v) => `${v}°`);
   const style = [["interf", null], ["ink-2", [8, 5]], ["ink-2", [10, 4, 2, 4]], ["interf", [2, 4]]];
   BAND_FIG8.forEach(({ pts }, i) => { g.save(); g.strokeStyle = C[style[i][0]]; g.lineWidth = 2.5; if (style[i][1]) g.setLineDash(style[i][1]); g.beginPath(); pts.forEach(([x, v], j) => (j ? g.lineTo(X(x), Y(v)) : g.moveTo(X(x), Y(v)))); g.stroke(); g.restore(); });
-  text(g, "0", X(0), B[1] + B[3] + 17, { size: 14, col: C["ink-3"], align: "center" });
-  text(g, "1 × λ/(2√ε)", X(1), B[1] + B[3] + 17, { size: 14, col: C["ink-3"], align: "right" });
+  MM_TEXT(g, "0", X(0), B[1] + B[3] + 17, { size: 14, col: C["ink-3"], align: "center" });
+  MM_TEXT(g, "1 × λ/(2√ε)", X(1), B[1] + B[3] + 17, { size: 14, col: C["ink-3"], align: "right" });
   legend(g, 16, h - 12, BAND_FIG8.map(({ f }, i) => [`${(f / 1e9).toFixed(0)}${i === 3 ? " GHz" : ""}`, C[style[i][0]], 2.5, style[i][1]]));
 }
 
@@ -9374,12 +9414,12 @@ function BAND_drawField(g, ctx, w, h) {
     // (the lower of a group's two moved down until they are 13 px apart)
     lab.sort((a, b) => a[2] - b[2]);
     if (lab[1][2] - lab[0][2] < 13) lab[1][2] = lab[0][2] + 13;
-    for (const [s, x, y] of lab) text(g, s, x, Math.min(y, B[1] + B[3] - 2), { size: 12, col: C.ink, align: "center", backed: true });
-    text(g, String(name), cx, B[1] + B[3] + 17, { size: 12, col: C["ink-3"], align: "center" });
+    for (const [s, x, y] of lab) MM_TEXT(g, s, x, Math.min(y, B[1] + B[3] - 2), { size: 12, col: C.ink, align: "center", backed: true });
+    MM_TEXT(g, String(name), cx, B[1] + B[3] + 17, { size: 12, col: C["ink-3"], align: "center" });
   });
-  text(g, "dBm", B[0] - 10, B[1] + B[3] + 20, { size: 12, col: C["ink-3"], align: "right" });
+  MM_TEXT(g, "dBm", B[0] - 10, B[1] + B[3] + 20, { size: 12, col: C["ink-3"], align: "right" });
   legend(g, 14, h - 10, [["narrow", C.measured, 2], ["wide", C.measured, 8], ["model", C.second, 4]]);
-  text(g, "on the bars: Mbps", w - 10, h - 6, { size: 12, col: C["ink-3"], align: "right" });
+  MM_TEXT(g, "on the bars: Mbps", w - 10, h - 6, { size: 12, col: C["ink-3"], align: "right" });
 }
 
 // ================================================================ c4 · fabrication, the problem (§1, §5, Fig. 2)
@@ -9490,7 +9530,7 @@ function BAND_drawRow(g, ctx, w, h) {
       if (Math.abs(err) > 3) { const a0 = tgt, a1 = tgt + err * deg; g.save(); g.strokeStyle = C.interf; g.lineWidth = 3; g.beginPath(); g.arc(cx, cy, r + 3, Math.min(a0, a1), Math.max(a0, a1)); g.stroke(); g.restore(); }
       line(g, cx, cy, cx + r * Math.cos(got), cy + r * Math.sin(got), C.second, 2.5);
     });
-    text(g, "phase", Bx + Bw + 8, 67, { size: 14, col: C["ink-2"] });
+    MM_TEXT(g, "phase", Bx + Bw + 8, 67, { size: 14, col: C["ink-2"] });
   }
   // the names at the right
   // the names at the right, each at its place and at least 16 px under the one above (δt at its line, the
@@ -9504,50 +9544,24 @@ function BAND_drawRow(g, ctx, w, h) {
     if (!s4 || step === 0 || step >= 3) names.push(["metal", Yt(tTop) + 8, C["ink-2"], 14]);
   }
   let lastY = -Infinity;
-  for (const [s, y0, col, size] of names) { const y = Math.max(y0, lastY + 16); text(g, s, Bx + Bw + 8, Math.min(y, h - 26), { size, col }); lastY = y; }
+  for (const [s, y0, col, size] of names) { const y = Math.max(y0, lastY + 16); MM_TEXT(g, s, Bx + Bw + 8, Math.min(y, h - 26), { size, col }); lastY = y; }
   const kz = sy / (cw / 1.25e-3);
-  text(g, s4 ? `1.25 mm wide; thickness ×${kz.toFixed(1)}` : `each 1.25 mm wide; thickness drawn ×${kz.toFixed(1)} the width's scale`, Bx, h - 10, { size: 13, col: C["ink-3"] });
+  // (the scale note under the row, "each 1.25 mm wide; thickness drawn ×k", left out in round 3: a detail the reader need not read; kz kept for the zoom)
   if (s4 && !vg) BAND_drawFilms(g, w - zoom + 4, 44, zoom - 12, h - 44 - 8, step);
 }
-// the back's films (s4), at a scale of their own: the dielectric's last part, the first 0.5 µm of the back drawn
-// large (10 nm Cr, 300 nm Cu sputtered, the skin depth inside it), a break, the rest of the plated 15 µm said, the
-// EcoFlex seal; the wave's field in the copper, e^(−depth / skin depth), gone within a micrometre
+// (Leonard 2026-12-04, round 3: "too many details and small words": the films' five names, their nanometres and the
+// field's curve gave way to the three layers a reader needs, in large words: the printed plastic, the copper back
+// (15 µm, from the click that adds it), the seal; and, on the click that speaks of it, why no wave passes)
 function BAND_drawFilms(g, x, y, ww, hh, step) {
   const show = step === 0 || step >= 3, skin = step === 0 || step >= 4;
-  g.save(); g.strokeStyle = C["line-strong"]; g.lineWidth = 1; g.strokeRect(x, y, ww, hh); g.restore();
-  text(g, "the back, closer", x + 6, y + 17, { size: 13, col: C["ink-3"] });
-  // the films in the left half of the box; every name in a column at their right, on the window's own ground (no
-  // word over a band, a dashed line or the curve)
-  const bw = Math.round(ww * 0.5), nx = x + bw + 6, top = y + 26, Yd = top + 20; // the dielectric's last part, then the films
-  g.save(); g.fillStyle = rgba(C3D["ink-3"], 0.5); g.fillRect(x + 1, top, bw, Yd - top); g.restore();
-  const names = [["PA 12", (top + Yd) / 2 + 4, C["ink-2"]]];
-  if (!show) { names.push(["no metal yet", Yd + 24, C["ink-3"]]); }
-  else {
-    const span = 0.5, um = (hh - (Yd - y) - 40) / span, z = (v) => Yd + v * um; // the first 0.5 µm drawn large
-    const cr = K.tCr * 1e6, sp = K.tCuSp * 1e6, yb = z(span);
-    g.save();
-    g.fillStyle = C.ink; g.fillRect(x + 1, z(0), bw, Math.max(1.5, z(cr) - z(0)));
-    g.fillStyle = rgba(C3D["ink-2"], 0.6); g.fillRect(x + 1, z(cr), bw, z(cr + sp) - z(cr));
-    g.fillStyle = rgba(C3D["ink-2"], 0.85); g.fillRect(x + 1, z(cr + sp), bw, yb - z(cr + sp));
-    g.restore();
-    line(g, x + 1, yb, x + bw + 1, yb, C.bg, 3, [4, 3]); // the break: the rest of the 15 µm not drawn
-    g.save(); g.fillStyle = rgba(C3D.prior, 0.5); g.fillRect(x + 1, yb + 4, bw, 14); g.restore();
-    names.push([`Cr ${(K.tCr * 1e9).toFixed(0)} nm`, z(cr) + 4, C["ink-2"]], [`Cu ${(K.tCuSp * 1e9).toFixed(0)} nm,`, (z(cr) + z(cr + sp)) / 2 - 2, C["ink-2"]], ["sputtered", null, C["ink-2"]]);
-    if (skin) {
-      // the wave's field in the copper, e^(−depth / skin depth), gone within a micrometre; the skin depth's dashed
-      // line across the films to its name
-      const zs = cr + K.skin60 * 1e6;
-      g.save(); g.strokeStyle = C.second; g.lineWidth = 2.5; g.beginPath();
-      for (let i = 0; i <= 40; i++) { const v = cr + (i / 40) * (span - cr), a = Math.exp(-(v - cr) / (K.skin60 * 1e6)), px = x + 6 + a * (bw - 12); i ? g.lineTo(px, z(v)) : g.moveTo(px, z(v)); }
-      g.stroke(); g.restore();
-      line(g, x + 1, z(zs), nx - 4, z(zs), C.interf, 2, [5, 3]);
-      names.push(["skin depth", z(zs) + 4, C.interf], [`${(K.skin60 * 1e9).toFixed(1)} nm`, null, C.interf]);
-    }
-    names.push(["Cu plated,", (z(cr + sp) + yb) / 2, C["ink-2"]], [`to ${(K.tCu * 1e6).toFixed(0)} µm`, null, C["ink-2"]], ["EcoFlex seal", yb + 15, C["ink-2"]]);
-  }
-  // each name at its place, at least 13 px under the one above (a second line straight under its first)
-  let last = -Infinity;
-  for (const [s, want, col] of names) { const yy = want == null ? last + 13 : Math.max(want, last + 13); text(g, s, nx, yy, { size: 12, col }); last = yy; }
+  const bw = Math.round(ww * 0.34), nx = x + bw + 10, band = (y0, hgt, fill) => { g.save(); g.fillStyle = fill; g.fillRect(x + 1, y0, bw, hgt); g.restore(); };
+  MM_TEXT(g, "the back, closer", x + 2, y + 16, { size: 16, col: C["ink-3"] });
+  const t0 = y + 30, H1 = Math.round((hh - 36) * 0.42), H2 = Math.round((hh - 36) * 0.38), H3 = hh - 36 - H1 - H2;
+  band(t0, H1, rgba(C3D["ink-3"], 0.5)); MM_TEXT(g, "PA 12 plastic", nx, t0 + H1 / 2 + 6, { size: 17, col: C["ink-2"] });
+  if (!show) { MM_TEXT(g, "no metal yet", nx, t0 + H1 + 24, { size: 17, col: C["ink-3"] }); return; }
+  band(t0 + H1, H2, rgba(C3D["ink-2"], 0.85)); MM_TEXT(g, `copper, ${(K.tCu * 1e6).toFixed(0)} µm`, nx, t0 + H1 + H2 / 2 + (skin ? -4 : 6), { size: 17, col: C.ink, weight: 600 });
+  if (skin) MM_TEXT(g, "stops the wave", nx, t0 + H1 + H2 / 2 + 18, { size: 16, col: C.interf });
+  band(t0 + H1 + H2, H3, rgba(C3D.prior, 0.5)); MM_TEXT(g, "seal", nx, t0 + H1 + H2 + H3 / 2 + 6, { size: 17, col: C["ink-2"] });
 }
 
 // Phase against thickness (Eq. 3, Fig. 2(b)), drawn by hand: no kind of the template draws a curve with a
@@ -9562,8 +9576,8 @@ function BAND_drawPhase(g, ctx, w, h) {
   const B = [70, 44, w - 70 - 180, h - 44 - 50], t1 = 2.4e-3, lo = -360, hi = 0;
   const Xt = (t) => B[0] + (t / t1) * B[2], Yp = (p) => B[1] + ((hi - p) / (hi - lo)) * B[3];
   yGrid(g, B, lo, hi, (v) => `${v}°`);
-  for (const t of [0, 0.5, 1, 1.5, 2]) text(g, String(t), Xt(t * 1e-3), B[1] + B[3] + 18, { size: 14, col: C["ink-3"], align: "center" });
-  text(g, "thickness, mm", B[0] + B[2] / 2, h - 8, { size: 14, col: C["ink-3"], align: "center" });
+  for (const t of [0, 0.5, 1, 1.5, 2]) MM_TEXT(g, String(t), Xt(t * 1e-3), B[1] + B[3] + 18, { size: 14, col: C["ink-3"], align: "center" });
+  MM_TEXT(g, "thickness, mm", B[0] + B[2] / 2, h - 8, { size: 14, col: C["ink-3"], align: "center" });
   const ph = (t, eps) => BAND_try(() => -((((-CHAIN.elementPhase(K, t, { f: K.f0, eps, inc: K.inc }) / deg) % 360) + 360) % 360), null);
   const curve = (eps, col, lw, dash) => {
     g.save(); g.strokeStyle = col; g.lineWidth = lw; if (dash) g.setLineDash(dash); g.beginPath(); let last = null;
@@ -9587,10 +9601,10 @@ function BAND_drawPhase(g, ctx, w, h) {
     const err = BAND_wrap(got - tgt);
     if (Math.abs(err) > 0.5) line(g, Xt(t), Yp(tgt), Xt(t), Yp(tgt + err), C.interf, 5);
     circle(g, Xt(t), Yp(got), 6, C.bg, 2, C.second);
-    text(g, `block ${j + 1}: ${BAND_num(Math.abs(err), 1)}° off`, B[0] + B[2] + 12, B[1] + 20, { size: 14, col: Math.abs(err) > 0.5 ? C.interf : C["ink-2"] });
+    MM_TEXT(g, `block ${j + 1}: ${BAND_num(Math.abs(err), 1)}° off`, B[0] + B[2] + 12, B[1] + 20, { size: 14, col: Math.abs(err) > 0.5 ? C.interf : C["ink-2"] });
   }
   const keys = [["ε 2.5, assumed", C["ink-2"], 2.5], ...(eT > K.epsLo + 0.01 ? [[`ε ${eT.toFixed(2)}, the print`, C.second, 3]] : []), ["paper (HFSS)", C.measured, 2]];
-  keys.forEach(([name, col, lw], k) => { line(g, B[0] + B[2] + 12, B[1] + 52 + k * 24, B[0] + B[2] + 36, B[1] + 52 + k * 24, col, lw); text(g, name, B[0] + B[2] + 42, B[1] + 57 + k * 24, { size: 13, col: C["ink-2"] }); });
+  keys.forEach(([name, col, lw], k) => { line(g, B[0] + B[2] + 12, B[1] + 52 + k * 24, B[0] + B[2] + 36, B[1] + 52 + k * 24, col, lw); MM_TEXT(g, name, B[0] + B[2] + 42, B[1] + 57 + k * 24, { size: 13, col: C["ink-2"] }); });
 }
 
 // ================================================================ s4 · the paper's recipe, the solution (§5–5.2)
@@ -9654,11 +9668,11 @@ let BAND_S4M = null;
 function BAND_drawS4Cut(g, ctx, w, h) {
   const st = SIMS.s4, F = (st.extra || {}).fab, vg = !st.ctl.dielectric;
   if (!F || !F.cut) return waiting(g, w, h, "making the design");
-  const iw = 150, B = [64, 50, w - 64 - iw - 64, h - 50 - 84], lo = -40, hi = 10, X = (p) => B[0] + ((p + 90) / 180) * B[2], Y = (v) => B[1] + B[3] - ((clamp(v, lo, hi) - lo) / (hi - lo)) * B[3];
+  const iw = 0, B = [64, 50, w - 64 - 30, h - 50 - 64] /* (round 3: the inset of Fig. 10(c), specular against δt, left out; the δt slider's effect is the readout) */, lo = -40, hi = 10, X = (p) => B[0] + ((p + 90) / 180) * B[2], Y = (v) => B[1] + B[3] - ((clamp(v, lo, hi) - lo) / (hi - lo)) * B[3];
   const [p0, , dp] = BEAMS.fan;
   g.save(); g.fillStyle = rgba(C3D.second, 0.1); g.fillRect(X(p0 - dp / 2), B[1], X(p0 + dp / 2) - X(p0 - dp / 2), B[3]); g.restore();
   yGrid(g, B, lo, hi, (v) => String(v));
-  for (const p of [-90, 0, 90]) text(g, `${p}°`, X(p), B[1] + B[3] + 18, { size: 14, col: C["ink-3"], align: "center" });
+  for (const p of [-90, 0, 90]) MM_TEXT(g, `${p}°`, X(p), B[1] + B[3] + 18, { size: 14, col: C["ink-3"], align: "center" });
   line(g, X(0), B[1], X(0), B[1] + B[3], C["ink-2"], 1.5, [6, 5]);
   const P = BAND_data("paperFig10d");
   const path = (xs, ys, col, lw, dash) => { g.save(); g.beginPath(); g.rect(B[0], B[1], B[2], B[3]); g.clip(); g.strokeStyle = col; g.lineWidth = lw; if (dash) g.setLineDash(dash); g.beginPath(); xs.forEach((x, i) => (i ? g.lineTo(X(x), Y(ys[i])) : g.moveTo(X(x), Y(ys[i])))); g.stroke(); g.restore(); };
@@ -9677,34 +9691,34 @@ function BAND_drawS4Cut(g, ctx, w, h) {
     if (i0 >= 0) {
       circle(g, X(0), Y(P.vg[i0]), 6, C.measured, 2.5, C.bg);
       line(g, lx + 84, ly + 8, X(0) - 7, Y(P.vg[i0]) - 1, C.measured, 1.5);
-      text(g, "no dielectric:", lx, ly, { size: 12, col: C.measured, backed: true });
-      text(g, "specular peak", lx, ly + 13, { size: 12, col: C.measured, backed: true });
+      MM_TEXT(g, "no dielectric:", lx, ly, { size: 12, col: C.measured, backed: true });
+      MM_TEXT(g, "specular peak", lx, ly + 13, { size: 12, col: C.measured, backed: true });
     }
   }
   // the key, under the plot, a row each for the model's and the paper's: the blocks, and no dielectric (the vacuum
   // grooves). (The frequency is the model's: the paper gives none for its Fig. 10 simulations, §5.)
   const row = (y, head, a, b) => {
-    text(g, head, 14, y + 4, { size: 12, col: C["ink-3"] });
-    line(g, 142, y, 164, y, a[0], a[1], a[2]); text(g, "blocks", 168, y + 4, { size: 12, col: C["ink-2"] });
-    line(g, 218, y, 240, y, b[0], b[1], b[2]); text(g, b[3], 244, y + 4, { size: 12, col: C["ink-2"] });
+    MM_TEXT(g, head, 14, y + 4, { size: 12, col: C["ink-3"] });
+    line(g, 142, y, 164, y, a[0], a[1], a[2]); MM_TEXT(g, "blocks", 168, y + 4, { size: 12, col: C["ink-2"] });
+    line(g, 218, y, 240, y, b[0], b[1], b[2]); MM_TEXT(g, b[3], 244, y + 4, { size: 12, col: C["ink-2"] });
   };
-  row(h - 30, "model, 60.48 GHz:", [C.second, vg ? 1.5 : 3], [C.interf, vg ? 3 : 1.5, null, "no dielectric (grooves)"]);
-  if (P) row(h - 14, "paper (HFSS):", [C.measured, 2], [C.measured, 2, [6, 4], "no dielectric (grooves)"]);
-  else text(g, "paper (HFSS): the grooves' specular lobe tops their main lobe", 14, h - 10, { size: 12, col: C["ink-3"] });
+  // (round 3: one row of the template's key, 17 px, in place of two rows of 12 px words)
+  legend(g, 14, h - 10, [["blocks", C.second, 3], ["no dielectric", C.interf, 3], ["paper", C.measured, 2]]);
+  return;
   // the inset: Fig. 10(c), the paper's specular side lobe against δt (rings), and the model's at 57 GHz (dots)
   const Q = BAND_data("paperFig10c"), ix = w - iw - 12, iy = 60, ih = h - iy - 86, qlo = -40, qhi = 0;
   if (!Q) return;
   const QX = (t) => ix + ((t - 0.4) / 1.0) * iw, QY = (v) => iy + ih - ((clamp(v, qlo, qhi) - qlo) / (qhi - qlo)) * ih;
   g.save(); g.strokeStyle = C.line; g.strokeRect(ix, iy, iw, ih); g.restore();
-  text(g, "specular vs δt", ix, iy - 8, { size: 13, col: C["ink-2"] });
-  for (const v of [-40, -20, 0]) text(g, String(v), ix - 4, QY(v) + 4, { size: 12, col: C["ink-3"], align: "right" });
-  for (const t of [0.4, 1.4]) text(g, t.toFixed(1), QX(t), iy + ih + 15, { size: 12, col: C["ink-3"], align: "center" });
-  text(g, "δt, mm", ix + iw / 2, iy + ih + 15, { size: 12, col: C["ink-3"], align: "center" });
+  MM_TEXT(g, "specular vs δt", ix, iy - 8, { size: 13, col: C["ink-2"] });
+  for (const v of [-40, -20, 0]) MM_TEXT(g, String(v), ix - 4, QY(v) + 4, { size: 12, col: C["ink-3"], align: "right" });
+  for (const t of [0.4, 1.4]) MM_TEXT(g, t.toFixed(1), QX(t), iy + ih + 15, { size: 12, col: C["ink-3"], align: "center" });
+  MM_TEXT(g, "δt, mm", ix + iw / 2, iy + ih + 15, { size: 12, col: C["ink-3"], align: "center" });
   line(g, QX(st.ctl.minT), iy, QX(st.ctl.minT), iy + ih, C.ink, 1.5);
   Q.x.forEach((t, i) => circle(g, QX(t), QY(Q.y[i]), 4.5, C.measured, 2, C.bg));
   if (!BAND_S4M) BAND_S4M = Q.x.map((t) => { const R = BAND_recipe(BAND_design("fan"), t, false); return R && R.lobes57 ? R.lobes57.sllSpec : null; });
   BAND_S4M.forEach((v, i) => { if (v != null) circle(g, QX(Q.x[i]), QY(v), 3.5, null, 0, C.second); });
-  text(g, "○ paper · ● model, 57 GHz", ix + iw, iy + ih + 33, { size: 12, col: C["ink-3"], align: "right" });
+  MM_TEXT(g, "○ paper · ● model, 57 GHz", ix + iw, iy + ih + 33, { size: 12, col: C["ink-3"], align: "right" });
 }
 
 Object.assign(PAGES, { c3: BAND_c3, s3: BAND_s3, c4: BAND_c4, s4: BAND_s4 });
@@ -16107,7 +16121,7 @@ const FB_H2C = "https://cdn.jsdelivr.net/npm/html2canvas-pro@1.5.8/dist/html2can
 const PAGE_THUMBS = {"about":"thumbs/about.jpg","all":"thumbs/all.jpg","c1":"thumbs/c1.jpg","c2":"thumbs/c2.jpg","c3":"thumbs/c3.jpg","c4":"thumbs/c4.jpg","demo":"thumbs/demo.jpg","exp-ablation":"thumbs/exp-ablation.jpg","exp-array":"thumbs/exp-array.jpg","exp-general":"thumbs/exp-general.jpg","exp-kg":"thumbs/exp-kg.jpg","exp-kg2":"thumbs/exp-kg2.jpg","exp-physics":"thumbs/exp-physics.jpg","exp-related":"thumbs/exp-related.jpg","exp-world":"thumbs/exp-world.jpg","explore":"thumbs/explore.jpg","gap":"thumbs/gap.jpg","how":"thumbs/how.jpg","idea":"thumbs/idea.jpg","inuse":"thumbs/inuse.jpg","level-1":"thumbs/level-1.jpg","motivation":"thumbs/motivation.jpg","open":"thumbs/open.jpg","s1":"thumbs/s1.jpg","s2":"thumbs/s2.jpg","s3":"thumbs/s3.jpg","s4":"thumbs/s4.jpg","see":"thumbs/see.jpg","sense2sim":"thumbs/sense2sim.jpg","sim-real":"thumbs/sim-real.jpg","start-2":"thumbs/start-2.jpg","start":"thumbs/start.jpg","terms":"thumbs/terms.jpg","title":"thumbs/title.jpg","use":"thumbs/use.jpg","who":"thumbs/who.jpg"};
 // what each answer says it came from: the simulation (its repository's name, Sense2Sim-<paper>), the kit's version and
 // the kind of reader (as picked on the first page, or the default kind marked "not picked"); tools/site.mjs fills S2S_SITE
-const S2S_SITE = {"name":"Sense2Sim-MilliMirror","kit":"6.0.0-alpha.99","title":"MilliMirror: 3D Printed Reflecting Surface for Millimeter-Wave Coverage Expansion","url":"https://ambient-intelligence-lab-umich-eecs.github.io/Sense2Sim-MilliMirror/","build":"20261205T000708","opening":true};
+const S2S_SITE = {"name":"Sense2Sim-MilliMirror","kit":"6.0.0-alpha.100","title":"MilliMirror: 3D Printed Reflecting Surface for Millimeter-Wave Coverage Expansion","url":"https://ambient-intelligence-lab-umich-eecs.github.io/Sense2Sim-MilliMirror/","build":"20261205T031519","opening":true};
 const s2sSite = () => S2S_SITE.name || (location.pathname.match(/\/(Sense2Sim-[^/]+)\//) || [])[1] || document.title;
 // (with the page's build: a note names the very version it was written on, so a step moved since can be found; the owner, 2026-11-28)
 const s2sKit = () => [S2S_SITE.kit, S2S_SITE.build].filter(Boolean).join(" · ");
